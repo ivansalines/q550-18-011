@@ -1,0 +1,11 @@
+{
+  "version": "Q550-v18.54c-recovery-Fix2",
+  "files": {
+    "FIX2_CHANGELOG.md": "806a3f711ee56e79cc1014577aa88c3ce0399dd5e5b78af94d4381478c8cb317",
+    "README.md": "ad7e34b828eb3954869e17714ce42fd668534842f6abeb041db5e2c7de303225",
+    "run_recovery.sh": "b41932a50a3dfe3b10391549a774188f1face1964ad100ec249a07f5a297f243",
+    "scripts/recover_existing_results.py": "b2ea3205a37eb170e8e5b25cb2858f479c310a6b7785ea117d03cc963c143cc5",
+    "tests/test_recovery.py": "df163d5038106a09b9036fb7effd4d37f3400b7dfa51f98ed35c6b3f366d1cde",
+    "tests/verify_patch.py": "1f78e6d62175f6df264d7919d93ca72a673c77ab29ca00b00c22a545af8465c2"
+  }
+}

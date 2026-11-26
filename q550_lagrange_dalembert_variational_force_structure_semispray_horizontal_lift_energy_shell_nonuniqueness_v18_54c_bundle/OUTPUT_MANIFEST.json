@@ -1,0 +1,12 @@
+{
+  "files": {
+    "results/SCIENTIFIC_REPORT_SERVER.md": "9f3d1a6354684a2f5d80610a53ef824fd130d8f2678494dad6eb5df217eb8ec3",
+    "results/report.json": "d5dc986f8795b51d3ed769f7b0fdac99c9921d459c983cbd085bf4c07a387d62",
+    "results/variational_case_summary.csv": "162bb932bb364bb3cebb46df1a77361a99154f74f5bfd64d32e625267fcbe3d5",
+    "results/variational_force_balance.csv": "d32115ea1a308bbc6923e3917d37c6e0a6d95ec651f9047876b13df0ef28ba2e",
+    "results/variational_lift_comparison.csv": "3302ac22399a081bdbf8b643de8bac4895e67b94c0f34df880086977fc45ac63",
+    "results/variational_lift_comparison.png": "07594461b120b381e8a2a2867f7ec1f6fe2f3677bc7a4fae08e1cb8b71d12793",
+    "results/variational_lift_generators_5d.npz": "c2bc25974ca5c51c95e51c742ed078007870e9033276c68fbe896763e19e235a",
+    "results/variational_nonpotential_curl.png": "6f0c1d19e8c5572aa2f30539cd4afd0c64f8c301849a5390d43ffcad28af4697"
+  }
+}

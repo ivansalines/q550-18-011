@@ -1,0 +1,13 @@
+RECOVERY_MODE_EXISTING_OUTPUTS_ONLY
+SOURCE_MANIFEST_PASS 15 files
+PARENT_V1854B_AUTHENTICATED {'SOURCE_MANIFEST.json': 16, 'OUTPUT_MANIFEST.json': 11}
+Traceback (most recent call last):
+  File "/root/elab1/hysteresis/q550_lagrange_dalembert_variational_force_structure_semispray_horizontal_lift_energy_shell_nonuniqueness_v18_54c_json_int64_sendback_recovery_fix1_bundle/scripts/recover_existing_results.py", line 170, in <module>
+    if __name__=='__main__':main()
+                            ~~~~^^
+  File "/root/elab1/hysteresis/q550_lagrange_dalembert_variational_force_structure_semispray_horizontal_lift_energy_shell_nonuniqueness_v18_54c_json_int64_sendback_recovery_fix1_bundle/scripts/recover_existing_results.py", line 145, in main
+    report=report_from_csv(points,lifts,cases,anc)
+  File "/root/elab1/hysteresis/q550_lagrange_dalembert_variational_force_structure_semispray_horizontal_lift_energy_shell_nonuniqueness_v18_54c_json_int64_sendback_recovery_fix1_bundle/scripts/recover_existing_results.py", line 102, in report_from_csv
+    if ranks!={5}:raise RuntimeError('SYMPLECTIC_RANK_MISMATCH '+str(ranks))
+                  ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+RuntimeError: SYMPLECTIC_RANK_MISMATCH {11}

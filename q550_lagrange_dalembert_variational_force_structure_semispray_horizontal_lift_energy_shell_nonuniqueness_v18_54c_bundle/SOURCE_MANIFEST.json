@@ -1,0 +1,19 @@
+{
+  "files": {
+    "ENVIRONMENT.md": "b3c5ef744cef899fa01e99647c56214defeed33d4c2bd0c5663be469c754d739",
+    "MATHEMATICAL_PROTOCOL.md": "6c0ce28e6d760f184dfa435c8450f58cbf92fe6d59b738b60a340f8ecf5df5fa",
+    "README.md": "da51ead4a1764593985ba6e73dc4b45ea47bb720e408fff7abbe1f4c9d0b06bf",
+    "SCIENTIFIC_DECISION_RULES.md": "7009a95bfac1c839d7f89fca0564ace53ed37181f2e4038638b16927592aabf2",
+    "inputs/v18_54b_authenticated_server_sendback.zip": "1eb01a3d0228bb0c45b134b0640f3ebf6e02249b3d27d541e1a55f1397761aa8",
+    "inputs_config.json": "5c6d02c105ab9a404945930bd9e0722168cffadb89fe00cc979544136eb78ec0",
+    "scripts/package_sendback.py": "0329ff76295995dd20f207f95b102e82020a34dc67db14dea071a3b25bbc1893",
+    "scripts/plot_summary.py": "a431fb18d118c9a83063b68e677b779c951438095f5dc21232315033469e2ca3",
+    "scripts/run_audit.py": "24dfae46c07284e9ee121e6cadc0211a2f38e9c131bb476a0eb6ac1d3d385181",
+    "scripts/run_on_server.sh": "639ea9af8e133431eafbf5cf279796f424d5378f6723ec9121a09366b686d41f",
+    "scripts/variational_geometry.py": "4e3378ce0b5458d99b9e12b1d05b4251c31e50d874f4104c8be5db40525a7361",
+    "scripts/verify_ancestry.py": "0d6f929197c955fdc5f415ce1717b434179aa7399c9afb1e6d5a03109d041d7c",
+    "scripts/verify_manifest.py": "1b539b83548c5b253627ec748e38c5a807fc729e0495d600ff4e4984d14257ca",
+    "tests/test_packaging.py": "9fea728aa12694f629c9f93752669db59a4aa208102143618bca5c1aa9567683",
+    "tests/test_synthetic.py": "a11d939b575da0848eeecd8df2b4b99ab560b31ac05985e877e1512eedcbcd3a"
+  }
+}

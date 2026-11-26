@@ -1,0 +1,9 @@
+{
+  "files": {
+    "README.md": "4e3b51a8f42fa732af1299e2708c07c0e2afca305d2bfdb918bb7b0a9fd98015",
+    "run_recovery.sh": "b41932a50a3dfe3b10391549a774188f1face1964ad100ec249a07f5a297f243",
+    "scripts/recover_existing_results.py": "78c0311779f622994a60cc4d70ade70f8382863c3af6dd7e6b8ec95df76efe9c",
+    "tests/test_recovery.py": "5c13d484d49d6c2bd9db202929d53b9b81db3eccf39fd1f9136bbacd4d5ce55a",
+    "tests/verify_patch.py": "1f78e6d62175f6df264d7919d93ca72a673c77ab29ca00b00c22a545af8465c2"
+  }
+}

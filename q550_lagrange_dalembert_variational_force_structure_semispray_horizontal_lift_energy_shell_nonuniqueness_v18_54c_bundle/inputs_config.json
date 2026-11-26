@@ -1,0 +1,26 @@
+{
+  "version": "Q550-v18.54c-Lagrange-dAlembert-Variational-Force-Structure-Semispray-Horizontal-Lift-Energy-Shell-Nonuniqueness",
+  "parent_b_filename": "v18_54b_authenticated_server_sendback.zip",
+  "parent_b_sha256": "1eb01a3d0228bb0c45b134b0640f3ebf6e02249b3d27d541e1a55f1397761aa8",
+  "probe_nodes": 61,
+  "smoke_nodes": 3,
+  "energy_shell_tilt_eta": [
+    0.0,
+    0.5
+  ],
+  "finite_difference_eps": 2e-06,
+  "thresholds": {
+    "parent_b0_tensor": 1e-09,
+    "acceleration_reconstruction": 1e-09,
+    "velocity_jacobian": 2e-09,
+    "legendre_identity": 1e-11,
+    "force_work": 1e-09,
+    "lift_constraint": 1e-09,
+    "symmetry": 1e-10,
+    "energy_shell_constraint": 1e-09,
+    "gauge_covariance": 2e-09,
+    "nonconservative_curl": 1e-07,
+    "zero_lag_b0": 1e-09
+  },
+  "scientific_scope": "Trace-conditioned postprocessing; not an independently derived conservative Lagrangian or unique material connection."
+}

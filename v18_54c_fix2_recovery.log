@@ -1,0 +1,7 @@
+RECOVERY_MODE_EXISTING_OUTPUTS_ONLY
+SOURCE_MANIFEST_PASS 15 files
+PARENT_V1854B_AUTHENTICATED {'SOURCE_MANIFEST.json': 16, 'OUTPUT_MANIFEST.json': 11}
+TWO_RANKS_VERIFIED Sasaki11D 11 symplectic_vertical 5
+RECOVERY_ROWS_PASS 366 2196 6 NPZ {'matrix_norm_error': 2.220446049250313e-16, 'time_error': 0.0, 'skew_error': 0.0}
+V1854C_SENDBACK_PACKAGE_PASS q550_lagrange_dalembert_variational_force_structure_semispray_horizontal_lift_energy_shell_nonuniqueness_v18_54c_bundle_server_sendback.zip OUTPUT_FILES 8
+V1854C_RECOVERY_COMPLETE_AUTHENTIC q550_lagrange_dalembert_variational_force_structure_semispray_horizontal_lift_energy_shell_nonuniqueness_v18_54c_bundle_server_sendback.zip OUTPUT_FILES 8

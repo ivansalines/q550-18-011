@@ -1,0 +1,64 @@
+{
+  "version": "Q550-v18.54c",
+  "n_cases": 6,
+  "n_nodes": 366,
+  "n_lift_rows": 2196,
+  "n_new_nonlinear_ivps": 0,
+  "scientific_decision": "AUTHENTIC_LAGRANGE_DALEMBERT_WORK_ACCOUNTED__SEMISPRAY_SYMMETRIC_DAMPING_ZERO_COMPLEMENT_SPIN__NO_UNIQUE_MATERIAL_LIFT",
+  "max_acceleration_replay_error": 2.1779126811982034e-15,
+  "max_velocity_derivative_error": 3.036811355733194e-11,
+  "max_force_energy_balance_error": 5.2909066017292616e-17,
+  "max_force_curl_derivative_error": 3.812085369592211e-11,
+  "max_dalembert_force_defect": 7.85097137824213e-17,
+  "max_passive_frame_covariance_error": 4.636179996601569e-16,
+  "max_parent_54b_tensor_replay_error": 9.00209626674754e-16,
+  "max_spray_spin": 2.9480827144841875e-16,
+  "max_energy_shell_tilt_spin": 0.11860776029466888,
+  "min_mean_noncurl": 0.019574254060993466,
+  "canonical_symplectic_vertical_isotropy": 0.0,
+  "canonical_symplectic_vertical_orthogonal_rank": 5,
+  "phase_space_sasaki_metric_rank": 11,
+  "ancestor": {
+    "parent_b": {
+      "SOURCE_MANIFEST.json": 16,
+      "OUTPUT_MANIFEST.json": 11
+    },
+    "parent_a": {
+      "SOURCE_MANIFEST.json": 15,
+      "OUTPUT_MANIFEST.json": 10
+    },
+    "y": {
+      "SOURCE_MANIFEST.json": 15,
+      "OUTPUT_MANIFEST.json": 8
+    },
+    "x": {
+      "SOURCE_MANIFEST.json": 14,
+      "OUTPUT_MANIFEST.json": 9
+    },
+    "w": {
+      "SOURCE_MANIFEST.json": 13,
+      "OUTPUT_MANIFEST.json": 7
+    },
+    "v": {
+      "SOURCE_MANIFEST.json": 14,
+      "OUTPUT_MANIFEST.json": 10
+    },
+    "u": {
+      "SOURCE_MANIFEST.json": 14,
+      "OUTPUT_MANIFEST.json": 8
+    },
+    "t": {
+      "SOURCE_MANIFEST.json": 13,
+      "OUTPUT_MANIFEST.json": 7
+    }
+  },
+  "limitations": [
+    "The model contains dissipation, active x-force and external phase forcing; it is not a purely conservative Euler-Lagrange system.",
+    "The Lagrange-dAlembert energy work identity is an exact accounting derived from the same source, not an independent empirical energy conservation law.",
+    "The semispray connection is determined by the chosen flat mass-normalized physical coordinates, physical time, and frozen external phase convention; it is not proven a unique material connection.",
+    "Canonical symplectic vertical orthogonality supplies no transverse horizontal selection; energy-shell tangency alone also leaves a vertical kernel.",
+    "Nonzero complementary spin under an alternate energy-preserving lift demonstrates conditional nonuniqueness, not a new physical torque.",
+    "The forcing phase is reconstructed from archived 10D source, not independently replayed; the trace extends formally beyond xi=25.6.",
+    "No full 11D recurrence or material holonomy is claimed."
+  ]
+}
