@@ -1,0 +1,18 @@
+{
+  "files": {
+    "results/report.json": "963d44ffa8bd4eb4590d52f26aa19133b9a1e1c7addfea06d65f3f3749113ab0",
+    "results/SCIENTIFIC_REPORT_SERVER.md": "b38f72683174e6d02b46196c15e0ff6108f183b050fea0cb0c1053cc347ef0d7",
+    "results/physical_window_local_metrics.csv": "257284e73db3679b63d805af098553469374582c4cf546033739f635359b9c07",
+    "results/physical_window_model_trace.csv": "dddd47ffe4840512063e5d7d01839737ee6472921300b4a7292ac84a19f86458",
+    "results/physical_window_jacobi_candidates.csv": "5b777a6637e452a126dd37eeb048b6e1ab611cfcec56bb9c19cb64395b314cf0",
+    "results/physical_window_pareto_frontier.csv": "1a42eddc65c0c123faeba0e145499285641badd66d6a2a7e64eb65b0d0d8d9a0",
+    "results/physical_window_metric_sensitivity.csv": "f8f677c94dad546493201fc67ea8680a7d2d9815c15de6319313fb5624c0be6d",
+    "results/physical_window_initial_plane_summary.csv": "418e6156383445b5dbf030e7ea4c67f3f53dcded8649b288a7db0b3836165fb3",
+    "results/physical_window_covariance.csv": "8ecf2d572d3df56839acd06545e514a3379e34dbb29719a45b1d3ce59166b403",
+    "results/physical_window_parent_d_replay.csv": "953329284c28f4491d7947a85b7941d2b4601f6e5c647e5941b04d90c1842bfd",
+    "results/physical_window_jacobi_matrices.npz": "9d1186052f750b4b443b0a4008ad9c542492b8898906b3397289346b7d51944f",
+    "results/physical_window_local_covariant_norms.png": "af0290fb25e6baa8a3f76a1b467a34c90e2abcd9fe5df3afce591e98008baffb",
+    "results/physical_window_initial_plane_pareto.png": "3fbd0bc296cf2529ad5a2536112f4876ed3f08d2e54a58e137870acf4eea51d1",
+    "results/physical_window_metric_sensitivity.png": "21ccc0e194e1c5a381242bc337f931eb864a877ac5912af0a642e9b5e12c9aa5"
+  }
+}

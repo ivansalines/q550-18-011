@@ -1,0 +1,17 @@
+SOURCE_MANIFEST_PASS 16 files
+SYNTHETIC_PHYSICAL_FRAME_JACOBI_CLOCK_GAUGE_PARETO_PASS
+SYNTHETIC_JSON_PATH_PACKAGING_PASS
+SYNTHETIC_FULL_SIZE_REPORT_CSV_NPZ_SENDBACK_PASS
+AUTHENTIC_V1853Z_PARENT_PASS {'SOURCE_MANIFEST.json': 19, 'OUTPUT_MANIFEST.json': 9}
+AUTHENTIC_PARENT_A_Z_Y_X_W_V_U_T_PASS {'SOURCE_MANIFEST.json': 15, 'OUTPUT_MANIFEST.json': 10}
+AUTHENTIC_PARENT_B_A_Z_Y_X_W_V_U_T_PASS {'SOURCE_MANIFEST.json': 16, 'OUTPUT_MANIFEST.json': 11}
+AUTHENTIC_V1854C_B_A_Z_Y_X_W_V_U_T_PARENT_PASS {'SOURCE_MANIFEST.json': 15, 'OUTPUT_MANIFEST.json': 8}
+AUTHENTIC_V1854D_REPLAY_PASS {'SOURCE_MANIFEST.json': 15, 'OUTPUT_MANIFEST.json': 15} ANCESTORS 9
+V1854E_CASE autonomous__autonomous physical_nodes 18 finite 756 Jacobi_IVPs 28 minimal_rate 2.5939 min_clock_rate 3.34644
+V1854E_CASE autonomous__original physical_nodes 18 finite 756 Jacobi_IVPs 28 minimal_rate 2.59415 min_clock_rate 3.34646
+V1854E_CASE autonomous__shared physical_nodes 18 finite 756 Jacobi_IVPs 28 minimal_rate 2.59402 min_clock_rate 3.34645
+V1854E_CASE original__autonomous physical_nodes 18 finite 756 Jacobi_IVPs 28 minimal_rate 2.59399 min_clock_rate 3.34642
+V1854E_CASE original__original physical_nodes 18 finite 756 Jacobi_IVPs 28 minimal_rate 2.59424 min_clock_rate 3.34644
+V1854E_CASE original__shared physical_nodes 18 finite 756 Jacobi_IVPs 28 minimal_rate 2.59411 min_clock_rate 3.34643
+V1854E_FULL_PASS 4536 candidate rows 648 local rows 168 Jacobi IVPs
+V1854E_SENDBACK_PACKAGE_PASS 14 outputs /root/elab1/hysteresis/q550_physical_window_covariant_jacobi_defect_passive_clock_constraint_initial_plane_selection_v18_54e_bundle_server_sendback.zip

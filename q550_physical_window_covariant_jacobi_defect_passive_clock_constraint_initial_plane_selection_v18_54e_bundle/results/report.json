@@ -1,0 +1,138 @@
+{
+  "version": "Q550-v18.54e",
+  "scope": "xi in [13.05,25.6], endpoint inside physical window",
+  "n_cases": 6,
+  "n_physical_local_nodes": 108,
+  "n_local_metric_rows": 648,
+  "n_finite_jacobi_ivps": 168,
+  "n_initial_plane_rows": 4536,
+  "n_frontier_rows": 648,
+  "n_metric_sensitivity_rows": 840,
+  "n_covariance_rows": 168,
+  "n_parent_d_replay_rows": 24,
+  "n_new_nonlinear_physical_ivps": 0,
+  "physical_xi_end": 25.6,
+  "max_jacobi_endpoint_xi": 25.580000000000002,
+  "max_trace_model_residual": 8.392315601699892e-09,
+  "max_nonorthogonal_gauge_tensor_error": 7.861192045218584e-16,
+  "max_parent_d_finite_replay_error": 0.0,
+  "max_corrected_passive_clock_error": 0.0,
+  "max_corrected_right_inverse_error": 9.159236897934108e-16,
+  "metric_sensitivity_without_simultaneous_zero": 840,
+  "metric_comparisons_total": 840,
+  "best_by_case": {
+    "autonomous__autonomous": {
+      "best_jacobi": {
+        "candidate": "cartesian__generalized__alpha_+2.00",
+        "mean_rate": 2.7875937755360556
+      },
+      "best_clock": {
+        "candidate": "cartesian__semispray__alpha_-1.00",
+        "mean_rate": 3.3813609179757864
+      }
+    },
+    "autonomous__original": {
+      "best_jacobi": {
+        "candidate": "cartesian__generalized__alpha_+2.00",
+        "mean_rate": 2.7874795357570976
+      },
+      "best_clock": {
+        "candidate": "cartesian__semispray__alpha_-1.00",
+        "mean_rate": 3.381364482008216
+      }
+    },
+    "autonomous__shared": {
+      "best_jacobi": {
+        "candidate": "cartesian__generalized__alpha_+2.00",
+        "mean_rate": 2.7875366774435433
+      },
+      "best_clock": {
+        "candidate": "cartesian__semispray__alpha_-1.00",
+        "mean_rate": 3.3813627014570486
+      }
+    },
+    "original__autonomous": {
+      "best_jacobi": {
+        "candidate": "cartesian__generalized__alpha_+2.00",
+        "mean_rate": 2.7876853877059378
+      },
+      "best_clock": {
+        "candidate": "cartesian__semispray__alpha_-1.00",
+        "mean_rate": 3.3813581104444714
+      }
+    },
+    "original__original": {
+      "best_jacobi": {
+        "candidate": "cartesian__generalized__alpha_+2.00",
+        "mean_rate": 2.7875710563069274
+      },
+      "best_clock": {
+        "candidate": "cartesian__semispray__alpha_-1.00",
+        "mean_rate": 3.381361678446423
+      }
+    },
+    "original__shared": {
+      "best_jacobi": {
+        "candidate": "cartesian__generalized__alpha_+2.00",
+        "mean_rate": 2.787628243786727
+      },
+      "best_clock": {
+        "candidate": "cartesian__semispray__alpha_-1.00",
+        "mean_rate": 3.3813598959506215
+      }
+    }
+  },
+  "decision": "PHYSICAL_WINDOW_COVARIANT_JACOBI_AND_PASSIVE_CLOCK_FAMILY_DIAGNOSTIC__PARETO_CONDITIONED__NO_UNIQUE_MATERIAL_SELECTION",
+  "parent": {
+    "parent_d": {
+      "SOURCE_MANIFEST.json": 15,
+      "OUTPUT_MANIFEST.json": 15
+    },
+    "parent_c": {
+      "SOURCE_MANIFEST.json": 15,
+      "OUTPUT_MANIFEST.json": 8
+    },
+    "parent_b": {
+      "SOURCE_MANIFEST.json": 16,
+      "OUTPUT_MANIFEST.json": 11
+    },
+    "parent_a": {
+      "SOURCE_MANIFEST.json": 15,
+      "OUTPUT_MANIFEST.json": 10
+    },
+    "y": {
+      "SOURCE_MANIFEST.json": 15,
+      "OUTPUT_MANIFEST.json": 8
+    },
+    "x": {
+      "SOURCE_MANIFEST.json": 14,
+      "OUTPUT_MANIFEST.json": 9
+    },
+    "w": {
+      "SOURCE_MANIFEST.json": 13,
+      "OUTPUT_MANIFEST.json": 7
+    },
+    "v": {
+      "SOURCE_MANIFEST.json": 14,
+      "OUTPUT_MANIFEST.json": 10
+    },
+    "u": {
+      "SOURCE_MANIFEST.json": 14,
+      "OUTPUT_MANIFEST.json": 8
+    },
+    "t": {
+      "SOURCE_MANIFEST.json": 13,
+      "OUTPUT_MANIFEST.json": 7
+    }
+  },
+  "limitations": [
+    "The genuine physical source window is restricted to xi<=25.6; no formal-clock segment enters any IVP.",
+    "All Jacobi IVPs use the authenticated interpolated Q550 source, not a new nonlinear evolution.",
+    "The forcing phase is reconstructed from archived source and frozen in the state linearization.",
+    "The 5+5+1 kinetic frame is coordinate-covariant under consistent pullback but remains a declared positive metric, not a uniquely selected material metric.",
+    "The initial planes form finite, explicitly sampled affine lift families. Absence of a simultaneous zero in that family is NOT a universal obstruction.",
+    "A transport-induced plane is Jacobi-invariant by definition but depends on the initial plane and can violate the passive clock constraint.",
+    "Projecting out the clock at the endpoint changes the transported plane; it does not produce a unique exact material connection.",
+    "Reported Pareto fronts are multiobjective conditioned diagnostics, not selection principles or holonomy certificates."
+  ]
+}

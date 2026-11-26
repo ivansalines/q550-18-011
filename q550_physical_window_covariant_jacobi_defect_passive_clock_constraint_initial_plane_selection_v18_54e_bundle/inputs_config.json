@@ -1,0 +1,69 @@
+{
+  "version": "Q550-v18.54e-Physical-Window-Covariant-Jacobi-Defect-Passive-Clock-Initial-Plane-Selection",
+  "parent_d_filename": "v18_54d_authenticated_server_sendback.zip",
+  "parent_d_sha256": "2b93a1d4727804d5e92e843eae36dd64ff999dcb274352803dcdbca72150d730",
+  "physical_xi_start": 13.05,
+  "physical_xi_end": 25.6,
+  "physical_boundary_tol": 1e-10,
+  "initial_plane_nodes_per_case": 7,
+  "horizons_xi": [
+    0.00875,
+    0.0175,
+    0.035,
+    0.07
+  ],
+  "family_alpha": [
+    -1.0,
+    -0.5,
+    0.0,
+    0.5,
+    1.0,
+    1.5,
+    2.0
+  ],
+  "families": [
+    [
+      "cartesian",
+      "generalized"
+    ],
+    [
+      "cartesian",
+      "semispray"
+    ],
+    [
+      "semispray",
+      "energy_shell_eta_0.5"
+    ]
+  ],
+  "main_metric": {
+    "velocity_scale": 1.0,
+    "clock_scale": 1.0
+  },
+  "alternative_metrics": [
+    [
+      0.5,
+      1.0
+    ],
+    [
+      2.0,
+      1.0
+    ],
+    [
+      1.0,
+      0.5
+    ],
+    [
+      1.0,
+      2.0
+    ]
+  ],
+  "jacobi_rtol": 1e-09,
+  "jacobi_atol": 1e-11,
+  "max_parent_finite_metric_difference": 3e-08,
+  "max_covariance_norm_difference": 2e-10,
+  "max_projection_error": 5e-09,
+  "max_passive_clock_input_error": 5e-09,
+  "max_phase_corrected_clock_error": 5e-09,
+  "zero_rate_tolerance": 1e-07,
+  "scope": "Physical xi<=25.6 trace-conditioned Jacobi, no nonlinear restart; initial-plane/metric family diagnosis, not unique material lift."
+}
