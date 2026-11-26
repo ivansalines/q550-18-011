@@ -1,0 +1,205 @@
+{
+  "version": "Q550-v18.54j",
+  "decision": "LOCAL_CURVATURE_CANCELLATION_TRAJECTORY_PERSISTENCE_AND_STITCHING_FAMILY_DIAGNOSTIC__NO_GLOBAL_MATERIAL_CLOCK_SELECTION_CERTIFICATE",
+  "parent_i_zip_sha256": "5f71aa13d6a723c3fa71f0cf97140ab760a7663b49bcd8beb10e7ab1a53ab3be",
+  "parent_ancestor": {
+    "parent_i_fix1": {
+      "SOURCE_MANIFEST.json": 19,
+      "OUTPUT_MANIFEST.json": 11
+    },
+    "parent_r1": {
+      "SOURCE_MANIFEST.json": 15,
+      "OUTPUT_MANIFEST.json": 12
+    },
+    "parent_h": {
+      "SOURCE_MANIFEST.json": 16,
+      "OUTPUT_MANIFEST.json": 11
+    },
+    "parent_g": {
+      "SOURCE_MANIFEST.json": 15,
+      "OUTPUT_MANIFEST.json": 10
+    },
+    "parent_f": {
+      "SOURCE_MANIFEST.json": 16,
+      "OUTPUT_MANIFEST.json": 9
+    },
+    "parent_e": {
+      "SOURCE_MANIFEST.json": 16,
+      "OUTPUT_MANIFEST.json": 14
+    },
+    "parent_d": {
+      "SOURCE_MANIFEST.json": 15,
+      "OUTPUT_MANIFEST.json": 15
+    },
+    "parent_c": {
+      "SOURCE_MANIFEST.json": 15,
+      "OUTPUT_MANIFEST.json": 8
+    },
+    "parent_b": {
+      "SOURCE_MANIFEST.json": 16,
+      "OUTPUT_MANIFEST.json": 11
+    },
+    "parent_a": {
+      "SOURCE_MANIFEST.json": 15,
+      "OUTPUT_MANIFEST.json": 10
+    },
+    "y": {
+      "SOURCE_MANIFEST.json": 15,
+      "OUTPUT_MANIFEST.json": 8
+    },
+    "x": {
+      "SOURCE_MANIFEST.json": 14,
+      "OUTPUT_MANIFEST.json": 9
+    },
+    "w": {
+      "SOURCE_MANIFEST.json": 13,
+      "OUTPUT_MANIFEST.json": 7
+    },
+    "v": {
+      "SOURCE_MANIFEST.json": 14,
+      "OUTPUT_MANIFEST.json": 10
+    },
+    "u": {
+      "SOURCE_MANIFEST.json": 14,
+      "OUTPUT_MANIFEST.json": 8
+    },
+    "t": {
+      "SOURCE_MANIFEST.json": 13,
+      "OUTPUT_MANIFEST.json": 7
+    }
+  },
+  "anchor_case": "original__shared",
+  "anchor_xi": 14.471,
+  "anchor_q": [
+    -1.1399485258997604,
+    -1.2990033963133973,
+    0.11783288657423602,
+    0.019415658598603322,
+    0.5028571249426362
+  ],
+  "anchor_q_speed": 1.3990446029997547,
+  "anchor_H_fro": 3.37536496306155,
+  "max_anchor_adapted_covariance_defect": 0.0,
+  "n_anchor_dense_samples": 401,
+  "n_dense_single_rows": 2005,
+  "n_width_summary": 5,
+  "n_six_case_transfer_rows": 1740,
+  "n_stitched_sample_rows": 1932,
+  "n_stitched_fits": 12,
+  "n_independent_fd_checks": 9,
+  "n_new_nonlinear_ivps": 0,
+  "n_new_linear_jacobi_ivps": 0,
+  "min_single_bump_clock_rate": 1.678807624079971,
+  "n_nonmonotone_transfer_samples": 0,
+  "min_stitched_clock_rate": 1.6782298191199392,
+  "max_independent_hessian_fd_error": 3.375366526737475e-06,
+  "widths": [
+    0.2,
+    0.1,
+    0.05,
+    0.02,
+    0.008
+  ],
+  "summary_by_width": [
+    {
+      "width": 0.2,
+      "n_samples": 401,
+      "minimum_rate": 1.678807624079971,
+      "min_source_ratio": 1.4522129816866364e-19,
+      "anchor_ratio": 1.4522129816866364e-19,
+      "connected_width_ratio_le_0p1_xi": 0.05000000000000071,
+      "connected_width_ratio_le_0p5_xi": 0.125,
+      "half_left_0p1": 0.025000000000000355,
+      "half_right_0p1": 0.025000000000000355,
+      "window_edge_censored_0p1": false,
+      "min_grad": 0.0,
+      "max_grad": 0.20452946374129602,
+      "max_hessian_operator_norm": 2.387652810260256,
+      "total_integrated_relative_improvement": 0.12252889818733739,
+      "anchor_q_speed": 1.3990446029997547,
+      "analytic_gradient_global_upper_bound": 0.9550611241041024
+    },
+    {
+      "width": 0.1,
+      "n_samples": 401,
+      "minimum_rate": 1.6789049544643178,
+      "min_source_ratio": 1.4522129816866364e-19,
+      "anchor_ratio": 1.4522129816866364e-19,
+      "connected_width_ratio_le_0p1_xi": 0.02499999999999858,
+      "connected_width_ratio_le_0p5_xi": 0.05999999999999872,
+      "half_left_0p1": 0.01249999999999929,
+      "half_right_0p1": 0.01249999999999929,
+      "window_edge_censored_0p1": false,
+      "min_grad": 0.0,
+      "max_grad": 0.10232973065953435,
+      "max_hessian_operator_norm": 2.387652810260256,
+      "total_integrated_relative_improvement": 0.06129852404051314,
+      "anchor_q_speed": 1.3990446029997547,
+      "analytic_gradient_global_upper_bound": 0.4775305620520512
+    },
+    {
+      "width": 0.05,
+      "n_samples": 401,
+      "minimum_rate": 1.6789356330013872,
+      "min_source_ratio": 1.4522129816866364e-19,
+      "anchor_ratio": 1.4522129816866364e-19,
+      "connected_width_ratio_le_0p1_xi": 0.010000000000001563,
+      "connected_width_ratio_le_0p5_xi": 0.030000000000001137,
+      "half_left_0p1": 0.005000000000000782,
+      "half_right_0p1": 0.005000000000000782,
+      "window_edge_censored_0p1": false,
+      "min_grad": 0.0,
+      "max_grad": 0.05117297543952823,
+      "max_hessian_operator_norm": 2.387652810260256,
+      "total_integrated_relative_improvement": 0.030632326952094772,
+      "anchor_q_speed": 1.3990446029997547,
+      "analytic_gradient_global_upper_bound": 0.2387652810260256
+    },
+    {
+      "width": 0.02,
+      "n_samples": 401,
+      "minimum_rate": 1.6789356935456763,
+      "min_source_ratio": 1.4522129816866364e-19,
+      "anchor_ratio": 1.4522129816866364e-19,
+      "connected_width_ratio_le_0p1_xi": 0.004999999999999005,
+      "connected_width_ratio_le_0p5_xi": 0.010000000000001563,
+      "half_left_0p1": 0.0024999999999995026,
+      "half_right_0p1": 0.0024999999999995026,
+      "window_edge_censored_0p1": false,
+      "min_grad": 0.0,
+      "max_grad": 0.020470092392617628,
+      "max_hessian_operator_norm": 2.387652810260256,
+      "total_integrated_relative_improvement": 0.01216658587599077,
+      "anchor_q_speed": 1.3990446029997547,
+      "analytic_gradient_global_upper_bound": 0.09550611241041024
+    },
+    {
+      "width": 0.008,
+      "n_samples": 401,
+      "minimum_rate": 1.6789356935456763,
+      "min_source_ratio": 1.4522129816866364e-19,
+      "anchor_ratio": 1.4522129816866364e-19,
+      "connected_width_ratio_le_0p1_xi": 0.0,
+      "connected_width_ratio_le_0p5_xi": 0.004999999999999005,
+      "half_left_0p1": 0.0,
+      "half_right_0p1": 0.0,
+      "window_edge_censored_0p1": false,
+      "min_grad": 0.0,
+      "max_grad": 0.007772410324449308,
+      "max_hessian_operator_norm": 2.387652810260256,
+      "total_integrated_relative_improvement": 0.005051173249036149,
+      "anchor_q_speed": 1.3990446029997547,
+      "analytic_gradient_global_upper_bound": 0.0382024449641641
+    }
+  ],
+  "limitations": [
+    "All physical states are authenticated trajectory INTERPOLATIONS and not new nonlinear integrations; between-node interval certification is not provided.",
+    "The Gaussian bump is a deliberately engineered scalar-clock counterfactual canceling a local source; no physical material time law is inferred.",
+    "Persistence widths use finite dense xi sampling, threshold 0.1 or 0.5 relative to the baseline source, and may be grid limited.",
+    "The multi-bump ridge fit is trained and held out on one near-anchor physical trajectory segment; positivity is enforced on sampled training and holdout points by scaling.",
+    "The stitched family is finite (center counts and widths declared) and cannot establish nonexistence of all smooth clocks on a trajectory or globally.",
+    "Monotonicity and Hessian bounds are evaluated along sampled trajectories, not certified over the full state space.",
+    "Clock gradients, Hessians, source vectors and their Euclidean norms refer to declared 5D physical-coordinate and xi conventions.",
+    "No unique constitutive material clock or physical holonomy is established."
+  ]
+}

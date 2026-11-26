@@ -1,0 +1,27 @@
+{
+  "version": "Q550-v18.54j-fix1",
+  "parent_version": "Q550-v18.54j",
+  "files": {
+    "ENVIRONMENT.md": "4e7d1ad84ebcdaec368e702cc201622860b4e0d0a34b9e523cbacee0ca658264",
+    "FIX1_CHANGELOG.md": "2c97b5e74f8a89bee96dba9708b364c43ff4d12aaa77856725e338940f1ca502",
+    "FIX1_PARENT_SOURCE_MANIFEST.json": "0cbcf3a2f2cf367d0a72d1c2e7b9d47c446ac16aaaf3de50acfbc63653a30f44",
+    "MATHEMATICAL_PROTOCOL.md": "44d63286581c4351d7ed1289731d33ffb2749f980a74ca37be90c41f522cf43a",
+    "README.md": "34790c3a24740957c47edd729b08a7d88ae425fc256d821fc0ead4fd98da0da2",
+    "SCIENTIFIC_DECISION_RULES.md": "5581b08fc12f9c44b33d836eab610931c9b3262f76f0e9e9530756c40cd79b38",
+    "inputs/v18_54i_fix1_authenticated_server_sendback.zip": "5f71aa13d6a723c3fa71f0cf97140ab760a7663b49bcd8beb10e7ab1a53ab3be",
+    "inputs_config.json": "c2a0ef28a75725b035a2674e276e851c69210d0b15bd7c21a1f896c354fad9ce",
+    "scripts/clock_curvature_i.py": "e7dc5de186e91d8019b1d8eea7e82a1cb40dc9ffd8ec281a4f5378d5740b2f08",
+    "scripts/clock_j.py": "7eeaa6e21e84ff30f0d1edc6f2f6602cccbf87677c927a47751c19c02cad7f94",
+    "scripts/geometry_i_verified.py": "bfcdec86e4159e20475539ef67404d5bde650cec73c5877fd3b5130a977dab89",
+    "scripts/package_sendback.py": "bb5145c2836629b89021ff3c78ace4cc20123e982c7b295273bc7764551b7612",
+    "scripts/parent_i.py": "7f83ddc4cd02d99b93b72b448c4fcc15d43da9d65c64c69e1d4829d43652e4ae",
+    "scripts/plot_j.py": "959bcd968a3fb0dcc9ce2643cfb179a09f68daa91b70fad73cd00351186f83d7",
+    "scripts/run_audit.py": "280517e9c5b2d32c393ba5f94435f68ec6e99811210a69fda75d5d1f4eb08d6b",
+    "scripts/run_on_server.sh": "8174f67f32cc9d50075c4e08f47931f3a51c191c16cae2edad638f609eb20261",
+    "scripts/trajectory_j.py": "86f7487b595f32a18b594fa649d8d88a57933894f8815cb7b519aab6450a3bb8",
+    "scripts/verify_manifest.py": "5672a18677f2863bc04e1fe124b27adc7ac23276cb59f64d4432d49fd6a2e528",
+    "tests/test_numpy_scalar_fix1.py": "fce3a5ca25d87545d8515f14077287b1bf7af8ecbd51cc020892379b6d6ad0ff",
+    "tests/test_packaging.py": "43383fb6d412c6a7024f77b423ae1f2513913a9c09157ab86cb77f8f37e23bcb",
+    "tests/test_synthetic.py": "d1562113d88d7425fd1b03133dba9ba8aca525ac1346f81b71ddc6cb35aee411"
+  }
+}

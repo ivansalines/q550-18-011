@@ -1,0 +1,16 @@
+{
+  "files": {
+    "results/physical_anchor_dense_curvature_persistence.csv": "ecadb5c7dcd8d681a997ec3407e15c1168d424ba63131b3e58953db0c177817f",
+    "results/physical_anchor_localized_width_summary.csv": "33554a409d40f7f2d914d3371417611f1258b4ce3695c6267a0802ccd8b88a09",
+    "results/physical_window_six_case_transfer.csv": "30e066739720ace8e8819fba64ebcc5ce7082aa872c2e21b20ac97292bb44c81",
+    "results/physical_anchor_stitched_clock_fit_and_holdout.csv": "63325861222993cb383cd74038fbd0a0d710d28f815f635a93c0fe4df62ead0d",
+    "results/physical_anchor_stitched_clock_samples.csv": "971e7ee9d9b386a536afd67075dc8d4ffe77d4e1c704cc57af5f6e77a57f4cfc",
+    "results/independent_bump_gradient_hessian_fd.csv": "6207467f963d8f3441962fc2769bee9dd0b514e1b65bdaae77eab9f89a49714b",
+    "results/report.json": "9720cbe4b726169bd6b2c2e61890a12659e13acb1b7d0231ff9c070acf3007e8",
+    "results/SCIENTIFIC_REPORT_SERVER.md": "89b9a2168c9a332a408fae8dc2cce97415a16d94c1af464e29124ace797b0985",
+    "results/single_anchor_curvature_persistence.png": "584683bc7bc4caff9f448bb2e704322cd066d68f1934cf3d2446d00d3939b25b",
+    "results/curvature_persistence_width_scaling.png": "31bc9ad59bf87b6ac901f67f79fc22a837198e2200e01ee80c72535c81ef5246",
+    "results/stitched_clock_holdout.png": "5873d8f983802cea76d4450aa68e3a5ff6e62730390d9ac83ab2c65ac5f74a55"
+  },
+  "source_manifest_sha256": "7110868aae7d9642d8c0d022dcab7d1c2bdee113eec20c11f3fa704696db7008"
+}

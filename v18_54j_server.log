@@ -1,0 +1,27 @@
+SOURCE_MANIFEST_PASS 18 files
+SYNTHETIC_CURVATURE_HESSIAN_STITCH_AND_FD_PASS
+V1854J_SENDBACK_PACKAGE_PASS 1 sources 11 outputs
+V1854J_SENDBACK_PATH /tmp/v1854j_package_synthetic_9ofi6bsk/synthetic_v1854j_bundle_server_sendback.zip
+SYNTHETIC_REPORT_MANIFEST_ZIP_PATH_PASS
+AUTHENTIC_PARENT_I_FIX1_PASS {'SOURCE_MANIFEST.json': 19, 'OUTPUT_MANIFEST.json': 11}
+AUTHENTIC_V1854HR1_PARENT_PASS {'SOURCE_MANIFEST.json': 15, 'OUTPUT_MANIFEST.json': 12}
+AUTHENTIC_V1854H_PARENT_PASS {'SOURCE_MANIFEST.json': 16, 'OUTPUT_MANIFEST.json': 11}
+AUTHENTIC_V1854G_PARENT_PASS {'SOURCE_MANIFEST.json': 15, 'OUTPUT_MANIFEST.json': 10}
+AUTHENTIC_V1853Z_PARENT_PASS {'SOURCE_MANIFEST.json': 19, 'OUTPUT_MANIFEST.json': 9}
+AUTHENTIC_PARENT_A_Z_Y_X_W_V_U_T_PASS {'SOURCE_MANIFEST.json': 15, 'OUTPUT_MANIFEST.json': 10}
+AUTHENTIC_PARENT_B_A_Z_Y_X_W_V_U_T_PASS {'SOURCE_MANIFEST.json': 16, 'OUTPUT_MANIFEST.json': 11}
+AUTHENTIC_V1854C_B_A_Z_Y_X_W_V_U_T_PARENT_PASS {'SOURCE_MANIFEST.json': 15, 'OUTPUT_MANIFEST.json': 8}
+AUTHENTIC_V1854D_REPLAY_PASS {'SOURCE_MANIFEST.json': 15, 'OUTPUT_MANIFEST.json': 15} ANCESTORS 9
+AUTHENTIC_V1854E_PARENT_PASS {'SOURCE_MANIFEST.json': 16, 'OUTPUT_MANIFEST.json': 14} FULL_GENEALOGY 10
+AUTHENTIC_V1854F_FIX1_PARENT_PASS {'SOURCE_MANIFEST.json': 16, 'OUTPUT_MANIFEST.json': 9} FULL_GENEALOGY 11
+Traceback (most recent call last):
+  File "/root/elab1/hysteresis/q550_clock_curvature_localization_trajectory_persistence_global_selection_obstruction_v18_54j_bundle/scripts/run_audit.py", line 230, in <module>
+    ap=argparse.ArgumentParser();ap.add_argument('--smoke',action='store_true');ap.add_argument('--require-parent',action='store_true');args=ap.parse_args();run(smoke=args.smoke)
+                                                                                                                                                             ~~~^^^^^^^^^^^^^^^^^^
+  File "/root/elab1/hysteresis/q550_clock_curvature_localization_trajectory_persistence_global_selection_obstruction_v18_54j_bundle/scripts/run_audit.py", line 59, in run
+    case=CFG['anchor_case'];t0=float(CFG['anchor_xi']);anchor=model.get(case,t0)
+                                                              ~~~~~~~~~^^^^^^^^^
+  File "/root/elab1/hysteresis/q550_clock_curvature_localization_trajectory_persistence_global_selection_obstruction_v18_54j_bundle/scripts/trajectory_j.py", line 38, in get
+    if abs(float(E@A@E.T))>1e-9:raise RuntimeError('UNSUPPORTED_EXPLICIT_CLOCK_FEEDBACK')
+           ~~~~~^^^^^^^^^
+TypeError: only 0-dimensional arrays can be converted to Python scalars

@@ -1,0 +1,8 @@
+{
+  "version": "Q550-v18.54j-numpy-scalar-fix1-patch",
+  "files": {
+    "README.md": "c596667935cd38aed00c2b6d5aada45c282862f6edd0336e0ad412f32f899e5e",
+    "apply_fix1.py": "cf0edb71c77463b60506d11b5400d3a383dc2c823d2f3de6eae8ed1c670be08f",
+    "run_fix1.sh": "ddb0ba2c8167ab5f96a0c2bef55abbdefce2eef85ac8e27e71727c163201fa0f"
+  }
+}
