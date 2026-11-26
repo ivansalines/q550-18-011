@@ -1,0 +1,10 @@
+{
+ "version":"Q550-v18.54h-r1",
+ "parent_h_filename":"v18_54h_authenticated_server_sendback.zip",
+ "parent_h_sha256":"bcaa0b89bf3eacc009a7e4229bee152c970b37271cd5d1f5cb2338253b12b029",
+ "physical_xi_start":13.05,"physical_xi_end":25.6,
+ "fd_steps":[1e-5,3e-6],
+ "tilt_variant_vectors":{"passive_identity":[0,0,0,0,0],"tilt_q1_p0p01":[0.01,0,0,0,0],"tilt_q1_m0p01":[-0.01,0,0,0,0],"tilt_q5_p0p01":[0,0,0,0,0.01]},
+ "expected_cases":6,"expected_physical_nodes":108,"expected_selection":3024,"expected_caps":12096,"expected_finite":2688,"expected_fits":168,"expected_sources":168,
+ "no_new_jacobi_ivps":true,"no_new_nonlinear_ivps":true
+}

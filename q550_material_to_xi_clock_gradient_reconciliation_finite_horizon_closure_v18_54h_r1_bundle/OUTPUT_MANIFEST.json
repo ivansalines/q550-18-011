@@ -1,0 +1,17 @@
+{
+  "files": {
+    "results/SCIENTIFIC_REPORT_SERVER.md": "a2e5161c94d1cbdce5d42822a1fb65d928945ce79097ffbc77eb0c90959f27d8",
+    "results/clock_xi_gradient_corrected_bounded_selection.png": "72889c6bc7f09227b6fe4a1c9e3f1db2b5324bf1cc328e96d95afa017aeffd91",
+    "results/clock_xi_gradient_independent_fd_validation.png": "b92f3b0b06d7bedd11967be1e62da7e4fd53aee40df79c4bfab557b7d3c075eb",
+    "results/clock_xi_gradient_reconciliation_finite_closure.png": "9025cfb96822e4297b863e3f557ab1b7a222f19d9beae646489bbb4818c5a1ce",
+    "results/physical_window_case_summary.csv": "05d4998a1b1b64c81ef7752dd7e2d8df3f7cdd99978e46b6e2b55edfe2fd21c7",
+    "results/physical_window_corrected_bounded_selection.csv": "c789d02064d2dc34b1cdd71ed205c1ef5dc228443b90d66aae6371cbd3c600f7",
+    "results/physical_window_corrected_cap_residuals.csv": "9d4ae4a4b98fc61efec71eb527efb09434c701e36b28c6980dc68add29661da5",
+    "results/physical_window_corrected_finite_extrapolation.csv": "374ec73b313fe97398745676b4914529d48adfd367e4c69afe8b117dbd17df8a",
+    "results/physical_window_corrected_jacobi_vector_limits.csv": "5b0c08167147e4c5b6f67819e936e4e2c33ba8efe0cae0224c452c444a9ea280",
+    "results/physical_window_corrected_local_sources.csv": "b41cd32d595816294a3c9afdd3b0117a6dfe24ccf933e66e30f27553fd44ed2a",
+    "results/physical_window_xi_gradient_fd_nodes.csv": "ded6127a9dec4ea70a1c9d6154512ab7eb703827d8b0437a577d5b8d55b4bda5",
+    "results/report.json": "a8696fa7fdfd06c3af5538536c406461dfcb68cf74b1d953b866f058f4b272e7"
+  },
+  "schema": "SHA256-relative-files-v1"
+}

@@ -1,0 +1,123 @@
+{
+  "version": "Q550-v18.54h-r1",
+  "decision": "MATERIAL_TO_XI_CLOCK_GRADIENT_RECONCILED__FINITE_HORIZON_VECTOR_CLOSURE_PASS__NO_UNIQUE_MATERIAL_CLOCK",
+  "n_cases": 6,
+  "n_physical_nodes": 108,
+  "n_corrected_selection_rows": 3024,
+  "n_corrected_cap_rows": 12096,
+  "n_clock_source_rows": 168,
+  "n_finite_rows_reused": 2688,
+  "n_corrected_fits": 168,
+  "n_new_linear_jacobi_ivps": 0,
+  "n_new_nonlinear_ivps": 0,
+  "original_h_sendback_sha256": "bcaa0b89bf3eacc009a7e4229bee152c970b37271cd5d1f5cb2338253b12b029",
+  "original_h_physical_monotonicity_unchanged": true,
+  "original_h_jacobi_vectors_unchanged": true,
+  "max_independent_gradient_fd_fro": 2.9287516634392256e-10,
+  "max_independent_gradient_fd_relative": 6.259937448123249e-11,
+  "max_clock_coordinate_covariance_defect": 5.063828969100836e-16,
+  "max_parent_h_material_gradient_replay_difference": 2.9606095353074124e-11,
+  "corrected_finite_closure_threshold_satisfied": true,
+  "finite_error_comparison": {
+    "passive_identity": {
+      "n": 42,
+      "mean_parent_h_smallest_error": 5.774068616355281e-06,
+      "mean_corrected_smallest_error": 5.774068616355281e-06,
+      "mean_corrected_extrapolation_error": 6.126529860777265e-09,
+      "mean_parent_h_extrapolation_error": 6.126529860777265e-09,
+      "median_corrected_small_h_order": 1.3934046602886232
+    },
+    "tilt_q1_p0p01": {
+      "n": 42,
+      "mean_parent_h_smallest_error": 0.01771827507470902,
+      "mean_corrected_smallest_error": 9.405644901256894e-06,
+      "mean_corrected_extrapolation_error": 6.107728888576328e-09,
+      "mean_parent_h_extrapolation_error": 0.01772095488244869,
+      "median_corrected_small_h_order": 1.4008975598106614
+    },
+    "tilt_q1_m0p01": {
+      "n": 42,
+      "mean_parent_h_smallest_error": 0.017721228993360438,
+      "mean_corrected_smallest_error": 9.491261314488465e-06,
+      "mean_corrected_extrapolation_error": 6.145601151564551e-09,
+      "mean_parent_h_extrapolation_error": 0.01772095689260896,
+      "median_corrected_small_h_order": 1.3706637615111488
+    },
+    "tilt_q5_p0p01": {
+      "n": 42,
+      "mean_parent_h_smallest_error": 5.738794021765843e-05,
+      "mean_corrected_smallest_error": 1.9203949336502136e-05,
+      "mean_corrected_extrapolation_error": 5.682683456145238e-09,
+      "mean_parent_h_extrapolation_error": 6.508799285349811e-05,
+      "median_corrected_small_h_order": 1.2411297436502786
+    }
+  },
+  "min_physical_xi": 13.05,
+  "max_finite_endpoint": 25.580000000000002,
+  "ancestor": {
+    "parent_h": {
+      "SOURCE_MANIFEST.json": 16,
+      "OUTPUT_MANIFEST.json": 11
+    },
+    "parent_g": {
+      "SOURCE_MANIFEST.json": 15,
+      "OUTPUT_MANIFEST.json": 10
+    },
+    "parent_f": {
+      "SOURCE_MANIFEST.json": 16,
+      "OUTPUT_MANIFEST.json": 9
+    },
+    "parent_e": {
+      "SOURCE_MANIFEST.json": 16,
+      "OUTPUT_MANIFEST.json": 14
+    },
+    "parent_d": {
+      "SOURCE_MANIFEST.json": 15,
+      "OUTPUT_MANIFEST.json": 15
+    },
+    "parent_c": {
+      "SOURCE_MANIFEST.json": 15,
+      "OUTPUT_MANIFEST.json": 8
+    },
+    "parent_b": {
+      "SOURCE_MANIFEST.json": 16,
+      "OUTPUT_MANIFEST.json": 11
+    },
+    "parent_a": {
+      "SOURCE_MANIFEST.json": 15,
+      "OUTPUT_MANIFEST.json": 10
+    },
+    "y": {
+      "SOURCE_MANIFEST.json": 15,
+      "OUTPUT_MANIFEST.json": 8
+    },
+    "x": {
+      "SOURCE_MANIFEST.json": 14,
+      "OUTPUT_MANIFEST.json": 9
+    },
+    "w": {
+      "SOURCE_MANIFEST.json": 13,
+      "OUTPUT_MANIFEST.json": 7
+    },
+    "v": {
+      "SOURCE_MANIFEST.json": 14,
+      "OUTPUT_MANIFEST.json": 10
+    },
+    "u": {
+      "SOURCE_MANIFEST.json": 14,
+      "OUTPUT_MANIFEST.json": 8
+    },
+    "t": {
+      "SOURCE_MANIFEST.json": 13,
+      "OUTPUT_MANIFEST.json": 7
+    }
+  },
+  "limitations": [
+    "Original parent h inputs, historical finite rates and all 84 old Jacobi IVPs are preserved, not recomputed.",
+    "The xi-clock derivative uses d_z[(omega/x)V]=(omega/x) d_z V + V tensor d_z(omega/x), with external forcing phase held fixed.",
+    "Corrected source, correction coefficients and bounds are conditional on the stated 11D model, Euclidean vertical norm, and chosen clock definition.",
+    "Finite vectors are the original archived h CSV values; only local source comparisons and derived diagnostics are recomputed.",
+    "No inference of a unique material clock, physical connection, global monotonicity, material holonomy or full state closure.",
+    "Only authenticated physical times xi<=25.6 are considered; no formal continuation."
+  ]
+}

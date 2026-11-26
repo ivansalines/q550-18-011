@@ -1,0 +1,21 @@
+{
+  "files": {
+    "ENVIRONMENT.md": "0b517a8badd88b6936f721eca83e2cbbc206efd30a70a67b385c2e3c7391361d",
+    "MATHEMATICAL_PROTOCOL.md": "a6ddd4cdbcfe88357f1cddbdd5f19525215a3f0f43f9a190cedb5bb28134db26",
+    "README.md": "e04238f8c54f75484a87cebeefb45cca5eb109c4db9fd3f1e92a47eb89e1ac75",
+    "SCIENTIFIC_DECISION_RULES.md": "a6b6e7e22590f941249e2aad8d84cd09764a7d1070cbe52411d338f88ad424f4",
+    "inputs/v18_54g_authenticated_server_sendback.zip": "beae8bf82d4b6382b8ed8e84ab1df5170b482ce4898452add9496dd456135715",
+    "inputs_config.json": "6fc65e1ea581e40bd7c796349eb8455925bfb921a03ed717d4abb35c4f500edb",
+    "scripts/clock_rephasing_v1854g_frozen.py": "348b49cdf9a6167e3c4aeff0a6f636de572259b365eab49888be5a838e4c3323",
+    "scripts/clock_tilt_h.py": "3999e154a9de24f770c171fe8dd9280f520815a38ed54c7efcb83bdb52084ac9",
+    "scripts/package_sendback.py": "eed127117d86f60b75d6df7ce1b0806240a7d15af1db7bfbc176bb68387942cb",
+    "scripts/parent_g.py": "6e23c3998e78656fd5e3c1f9254eb0fcce1ef772d84abb5a041e56d1900e9747",
+    "scripts/plot_h.py": "8d0fe82b021eed7a834dcd425dc1101c0c442691b07a26363b5dc58d55b3dbcd",
+    "scripts/run_audit.py": "e37bee8ae822a6f7b23578925438268bb62b05644b56147c784cefa17b691d85",
+    "scripts/run_on_server.sh": "ec28a13bd570747d4c82bfb28eb8b119d7987163c8337dd73347813273925da1",
+    "scripts/verify_manifest.py": "4c8cba4ca6c84e1d89799153eabbc89af555e5efa522a04235a7d2c996537bd0",
+    "tests/test_packaging.py": "5cb33467398f22f53132e43966f01744246e133c65a5bbd81f8f089c2b070992",
+    "tests/test_synthetic.py": "78cfc6974620469194b92bb0a97e2d77972caa989c52268c9cf343f763f812d6"
+  },
+  "schema": "SHA256-relative-files-v1"
+}

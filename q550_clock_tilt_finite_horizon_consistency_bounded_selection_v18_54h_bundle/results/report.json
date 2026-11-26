@@ -1,0 +1,97 @@
+{
+  "version": "Q550-v18.54h",
+  "decision": "CLOCK_REDEFINITION_MONOTONICITY_CONDITIONAL__BOUNDED_VERTICAL_SELECTION_OBSTRUCTED_NEAR_PASSIVE_CLOCK__FINITE_HORIZON_TANGENT_CONSISTENCY_DIAGNOSTIC__NO_UNIQUE_MATERIAL_CLOCK",
+  "n_cases": 6,
+  "n_physical_local_nodes": 108,
+  "n_tilt_selection_rows": 3024,
+  "n_bounded_cap_rows": 12096,
+  "n_monotonicity_rows": 774,
+  "n_finite_refinement_rows": 2688,
+  "n_finite_extrapolations": 168,
+  "n_finite_starts": 42,
+  "n_new_linear_jacobi_ivps": 84,
+  "n_new_nonlinear_ivps": 0,
+  "n_old_jacobi_comparisons": 168,
+  "max_parent_g_local_replay_difference": 0.0,
+  "max_parent_g_finite_replay_difference": 1.3322676295501878e-15,
+  "max_reintegrated_vs_old_jacobi_fro": 5.1387517248961516e-11,
+  "max_linear_ivp_tolerance_difference": 7.299871814682808e-11,
+  "min_clock_rate": 1.6789618868393785,
+  "min_monotonic_uniform_margin_at_epsilon_0p1": 1.5390813342728318,
+  "sufficient_monotonic_epsilon_bound_on_dense_grid": 1.1918779296489708,
+  "min_finite_endpoint": 13.0515,
+  "max_finite_endpoint": 25.580000000000002,
+  "clock_scaled_correction_by_direction": {
+    "q1": {
+      "min_scaled_correction": 1.9320872041336816,
+      "max_scaled_correction": 1.984063270944014
+    },
+    "q5": {
+      "min_scaled_correction": 13.357041633110473,
+      "max_scaled_correction": 13.65284278180932
+    }
+  },
+  "ancestor": {
+    "parent_g": {
+      "SOURCE_MANIFEST.json": 15,
+      "OUTPUT_MANIFEST.json": 10
+    },
+    "parent_f": {
+      "SOURCE_MANIFEST.json": 16,
+      "OUTPUT_MANIFEST.json": 9
+    },
+    "parent_e": {
+      "SOURCE_MANIFEST.json": 16,
+      "OUTPUT_MANIFEST.json": 14
+    },
+    "parent_d": {
+      "SOURCE_MANIFEST.json": 15,
+      "OUTPUT_MANIFEST.json": 15
+    },
+    "parent_c": {
+      "SOURCE_MANIFEST.json": 15,
+      "OUTPUT_MANIFEST.json": 8
+    },
+    "parent_b": {
+      "SOURCE_MANIFEST.json": 16,
+      "OUTPUT_MANIFEST.json": 11
+    },
+    "parent_a": {
+      "SOURCE_MANIFEST.json": 15,
+      "OUTPUT_MANIFEST.json": 10
+    },
+    "y": {
+      "SOURCE_MANIFEST.json": 15,
+      "OUTPUT_MANIFEST.json": 8
+    },
+    "x": {
+      "SOURCE_MANIFEST.json": 14,
+      "OUTPUT_MANIFEST.json": 9
+    },
+    "w": {
+      "SOURCE_MANIFEST.json": 13,
+      "OUTPUT_MANIFEST.json": 7
+    },
+    "v": {
+      "SOURCE_MANIFEST.json": 14,
+      "OUTPUT_MANIFEST.json": 10
+    },
+    "u": {
+      "SOURCE_MANIFEST.json": 14,
+      "OUTPUT_MANIFEST.json": 8
+    },
+    "t": {
+      "SOURCE_MANIFEST.json": 13,
+      "OUTPUT_MANIFEST.json": 7
+    }
+  },
+  "limitations": [
+    "Monotonicity is checked only on the interpolated, authenticated physical traces; it does not establish positivity on arbitrary perturbed trajectories.",
+    "A new clock tau=theta+beta.q is a state-mixed counterfactual definition, not a passive relabeling of original material time.",
+    "Bounded selection uses declared Euclidean vertical norms; uniform lower bound is conditional on that norm and the given 11D tangent model.",
+    "The reconstructed external phase is trace-conditioned and frozen when differentiating the physical state.",
+    "New linear Jacobi IVPs are permitted; no nonlinear physical IVPs are integrated.",
+    "Old archived Jacobi maps are a reference with their original integration convention; mismatch is reported rather than masked.",
+    "No unique physical clock or material connection, global time monotonicity, holonomy, or full state closure is claimed."
+  ]
+}

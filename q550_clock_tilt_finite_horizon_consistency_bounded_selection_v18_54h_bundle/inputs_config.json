@@ -1,0 +1,89 @@
+{
+  "version": "Q550-v18.54h",
+  "parent_g_filename": "v18_54g_authenticated_server_sendback.zip",
+  "parent_g_sha256": "beae8bf82d4b6382b8ed8e84ab1df5170b482ce4898452add9496dd456135715",
+  "physical_xi_start": 13.05,
+  "physical_xi_end": 25.6,
+  "physical_boundary_tol": 1e-09,
+  "finite_horizons": [
+    0.0005,
+    0.001,
+    0.002,
+    0.004,
+    0.00875,
+    0.0175,
+    0.035,
+    0.07
+  ],
+  "finite_beta_variants": {
+    "passive_identity": [
+      0,
+      0,
+      0,
+      0,
+      0
+    ],
+    "tilt_q1_p0p01": [
+      0.01,
+      0,
+      0,
+      0,
+      0
+    ],
+    "tilt_q1_m0p01": [
+      -0.01,
+      0,
+      0,
+      0,
+      0
+    ],
+    "tilt_q5_p0p01": [
+      0,
+      0,
+      0,
+      0,
+      0.01
+    ]
+  },
+  "finite_rtol": [
+    1e-09,
+    1e-11
+  ],
+  "finite_atol": [
+    1e-11,
+    1e-13
+  ],
+  "tilt_epsilon": [
+    0.1,
+    0.03,
+    0.01,
+    0.003,
+    0.001,
+    0.0003,
+    0.0001
+  ],
+  "tilt_directions": [
+    1,
+    5
+  ],
+  "tilt_signs": [
+    -1,
+    1
+  ],
+  "correction_caps": [
+    1.0,
+    10.0,
+    100.0,
+    1000.0
+  ],
+  "monotonic_grid_nodes": 129,
+  "clock_scale": 1.0,
+  "expected_cases": 6,
+  "expected_physical_nodes": 108,
+  "expected_finite_starts_per_case": 7,
+  "expected_linear_ivps": 84,
+  "expected_finite_rows": 2688,
+  "expected_selection_rows": 3024,
+  "expected_bounded_rows": 12096,
+  "expected_monotonic_rows": 774
+}

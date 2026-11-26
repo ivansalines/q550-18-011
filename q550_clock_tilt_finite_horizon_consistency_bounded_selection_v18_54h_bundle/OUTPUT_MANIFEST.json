@@ -1,0 +1,16 @@
+{
+  "files": {
+    "results/SCIENTIFIC_REPORT_SERVER.md": "acbdaf51598acede897709e576d0bd17955d0e5fbe1e443512c10fd52dd40760",
+    "results/clock_tilt_bounded_correction.png": "d871ad6d0665bfe6e3d7d7e3f05dde24b073d536c22d629013b5a5e71d3e9e1b",
+    "results/clock_tilt_jacobi_vector_convergence.png": "6ef9a07260761657eaf39f38af09550af5722213f6b7fd28035349b8191fb51c",
+    "results/clock_tilt_physical_monotonicity_margin.png": "046136968d3be541e389ee5f7d274661d2af1cb7195fa8c537c213668b76e6d5",
+    "results/physical_window_bounded_clock_tilt_selection.csv": "f68344ae174ea1d45ae904d5969d3a7cfb957acfa10368ef54eddd7cee7cb50b",
+    "results/physical_window_cap_constrained_clock_residuals.csv": "15cd5896467f7a2f6f89ed5fe5d9baf251c360947392bf5f0fffff5730c0f66e",
+    "results/physical_window_case_summary.csv": "c500d71021625fb545756b29f7e0be70f6fab51c1a5f09bcc967a4067e03d391",
+    "results/physical_window_clock_monotonicity.csv": "0f6170fba827e4774360f71a989c384cc6f032704e84ff55ea139ba73dd17311",
+    "results/physical_window_finite_extrapolation.csv": "5307e79473bdb4061be89a5b4f60581ab5f689dab0f198684bc79808bfa186f2",
+    "results/physical_window_jacobi_horizon_refinement.csv": "7f3ecac531c88ca8ce3e8f2bc97f59356307acbcce951907b3b2c48ebd3e7627",
+    "results/report.json": "69ae14f1e6af28242c144b2c61c403f55cdf0e9eed02c697dbd2ea0ff18e8dd6"
+  },
+  "schema": "SHA256-relative-files-v1"
+}
