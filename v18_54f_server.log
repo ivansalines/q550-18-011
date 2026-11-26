@@ -1,0 +1,11 @@
+SOURCE_MANIFEST_PASS 15 files
+Traceback (most recent call last):
+  File "/root/elab1/hysteresis/q550_passive_clock_infinitesimal_obstruction_vertical_control_rank_v18_54f_bundle/tests/test_synthetic.py", line 40, in <module>
+    if __name__=='__main__':check()
+                            ~~~~~^^
+  File "/root/elab1/hysteresis/q550_passive_clock_infinitesimal_obstruction_vertical_control_rank_v18_54f_bundle/tests/test_synthetic.py", line 22, in check
+    t=control_data(B,J,L)
+  File "/root/elab1/hysteresis/q550_passive_clock_infinitesimal_obstruction_vertical_control_rank_v18_54f_bundle/scripts/control_geometry.py", line 33, in control_data
+    K=-g.T@b/float(g@g.T)
+             ~~~~~^^^^^^^
+TypeError: only 0-dimensional arrays can be converted to Python scalars

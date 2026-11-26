@@ -1,0 +1,19 @@
+{
+  "version": "Q550-v18.54f",
+  "parent_e_filename": "v18_54e_authenticated_server_sendback.zip",
+  "parent_e_sha256": "1340649b5879be015f558fee814cc773fb7e1c31f73fd1fc143a28c3c960a8c0",
+  "physical_xi_start": 13.05,
+  "physical_xi_end": 25.6,
+  "physical_boundary_tol": 1e-10,
+  "zero_control_relative_tolerance": 1e-09,
+  "zero_control_absolute_tolerance": 1e-10,
+  "minimum_obstruction_norm": 1e-05,
+  "max_constraint_defect": 2e-09,
+  "max_gauge_defect": 1e-09,
+  "finite_probe_vertical_amplitude": 0.2,
+  "expected_local_nodes": 108,
+  "expected_finite_ivps_reused": 168,
+  "expected_lift_names": 6,
+  "max_trace_model_residual": 1e-05,
+  "scope": "Infinitesimal 11D tangent model conditioned on archived Q550 trajectory and frozen external drive. No nonlinear or new linear IVPs."
+}

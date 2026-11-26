@@ -1,0 +1,10 @@
+{
+  "change": "float(g@g.T) -> float((g@g.T).item())",
+  "fix": "v18.54f-scalar-array-rank1-fix1",
+  "new_control_geometry_sha256": "4d3ca6dd21bdbd3e616f75cb9d693f17bcf5102c1818ead0d75d9563249d3575",
+  "numerical_audit_results_inherited": false,
+  "original_SOURCE_MANIFEST_sha256": "f86cbd56d6606a6f1fe7c4656ccd9144efdadcea7f880251ec5a43a852cf3d1f",
+  "original_control_geometry_sha256": "6542c276ec300b74758bd5b68e87dba960cc3ce9b2e71c2e6ab94bf63633659a",
+  "original_root": "q550_passive_clock_infinitesimal_obstruction_vertical_control_rank_v18_54f_bundle",
+  "physics_changed": false
+}

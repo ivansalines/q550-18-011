@@ -1,0 +1,91 @@
+{
+  "version": "Q550-v18.54f",
+  "decision": "PHYSICAL_WINDOW_SAMPLED_RANK_ZERO_VERTICAL_CLOCK_CONTROL__NONZERO_UNCANCELLABLE_CLOCK_SOURCE__CONDITIONAL_POINTWISE_OBSTRUCTION__NO_UNIQUE_MATERIAL_CONNECTION",
+  "n_cases": 6,
+  "n_physical_local_nodes": 108,
+  "n_historical_lift_checks": 648,
+  "n_finite_clock_lift_checks": 1176,
+  "n_reused_jacobi_maps": 168,
+  "n_new_jacobi_ivps": 0,
+  "n_new_nonlinear_ivps": 0,
+  "state_dimension": 11,
+  "configuration_dimension": 5,
+  "constraint_rank": 6,
+  "vertical_kernel_dimension": 5,
+  "clock_control_rank_possible": [
+    0,
+    1
+  ],
+  "n_rank_zero_nodes": 108,
+  "n_rank_one_nodes": 0,
+  "min_unavoidable_clock_source": 3.3391513167200437,
+  "max_unavoidable_clock_source": 3.4131169267731134,
+  "max_vertical_control_norm": 1.893497089899626e-16,
+  "max_control_rowspan_residual": 2.220446049250313e-16,
+  "max_nonorthogonal_covariance_error": 6.029700746661467e-16,
+  "max_parent_e_clock_replay_error": 0.0,
+  "max_trace_model_residual": 8.392315601699892e-09,
+  "max_finite_right_inverse_error": 6.051145001029364e-16,
+  "finite_first_order_clock_errors_by_h": {
+    "0.00875": 0.0005934611316836737,
+    "0.0175": 0.0023675872256112202,
+    "0.035": 0.009454509085137522,
+    "0.07": 0.03792500171846928
+  },
+  "local_rank_zero_conditional_obstruction": true,
+  "parent": {
+    "parent_e": {
+      "SOURCE_MANIFEST.json": 16,
+      "OUTPUT_MANIFEST.json": 14
+    },
+    "parent_d": {
+      "SOURCE_MANIFEST.json": 15,
+      "OUTPUT_MANIFEST.json": 15
+    },
+    "parent_c": {
+      "SOURCE_MANIFEST.json": 15,
+      "OUTPUT_MANIFEST.json": 8
+    },
+    "parent_b": {
+      "SOURCE_MANIFEST.json": 16,
+      "OUTPUT_MANIFEST.json": 11
+    },
+    "parent_a": {
+      "SOURCE_MANIFEST.json": 15,
+      "OUTPUT_MANIFEST.json": 10
+    },
+    "y": {
+      "SOURCE_MANIFEST.json": 15,
+      "OUTPUT_MANIFEST.json": 8
+    },
+    "x": {
+      "SOURCE_MANIFEST.json": 14,
+      "OUTPUT_MANIFEST.json": 9
+    },
+    "w": {
+      "SOURCE_MANIFEST.json": 13,
+      "OUTPUT_MANIFEST.json": 7
+    },
+    "v": {
+      "SOURCE_MANIFEST.json": 14,
+      "OUTPUT_MANIFEST.json": 10
+    },
+    "u": {
+      "SOURCE_MANIFEST.json": 14,
+      "OUTPUT_MANIFEST.json": 8
+    },
+    "t": {
+      "SOURCE_MANIFEST.json": 13,
+      "OUTPUT_MANIFEST.json": 7
+    }
+  },
+  "limitations": [
+    "The pointwise rank decision is conditional on explicit numerical thresholds and sampled xi<=25.6 nodes.",
+    "The full affine constrained-lift statement is local and conditional on the frozen external driving phase and chosen passive clock coordinate.",
+    "Finite-horizon checks replay archived v18.54e Jacobi propagators; no new differential equations are integrated.",
+    "The Q550 source trajectory is interpolated; trace-model residuals are measured.",
+    "Changing the clock convention or enlarging the state or control space changes the question.",
+    "Covariance is checked under consistent passive transformation; no unique state metric or material connection is inferred.",
+    "No material torsion, physical closure, or holonomy is certified."
+  ]
+}

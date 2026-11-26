@@ -1,0 +1,10 @@
+{
+  "files": {
+    "README.md": "39f81365b49fe27dd8fe8cd89be0a3a5731052e427a75917f25e13d47248a6fe",
+    "run_fix1.sh": "dfa6b3ce9c07900b2dad2a0410a5a878f1eb53c2f30106306e2ee1adc45d7b64",
+    "scripts/apply_fix1.py": "5ea24b8a3400e14c4eb798049deef8c55341b0e5110f22a7382aad7fbde1e776",
+    "scripts/verify_fix1.py": "ffa48ad280fd59cca9455f6a79c3252feee1e5d11c6f35f18094dee84a050832",
+    "tests/test_patch.py": "9cb4595510a9af084ead65321ece7aefacdcb4e939a76e86608951adc6fc8cd1"
+  },
+  "schema": "SHA256-relative-files-v1"
+}

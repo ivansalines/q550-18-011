@@ -1,0 +1,14 @@
+{
+  "files": {
+    "results/SCIENTIFIC_REPORT_SERVER.md": "fc8e5cd71ae822150cd261a5b22bf6f844c693e97f172511b3aac6e778f14076",
+    "results/clock_source_finite_first_order_convergence.png": "637e2afb442566b4a65aac1a10389cba5c0dbb8f64e5811c71b47d6a7856c73f",
+    "results/clock_source_physical_window.png": "651612e10e223f78ca01d4a0ab6fe1170d44e0677f53f11164a5c0f07d6a1e2a",
+    "results/physical_window_clock_control_matrices.npz": "9fe0f79eb8d5109bad99c919feb02eb5e6bea75b1c083e23328ecf7eb67137df",
+    "results/physical_window_control_case_summary.csv": "223c8a8e297c8892ac8c325f5edf88d40bc626826858969b41985b8410f87bfb",
+    "results/physical_window_finite_clock_jacobi.csv": "e795faf213b4a235635e4af1a32c3cb1b054dbecd2a9c20949c78ae4300ee4a2",
+    "results/physical_window_six_lift_clock_invariance.csv": "34cdd0b2fb93247fefd601039a6c1ca1c2c1b4d8e3a7fe976866fa2db82e9e78",
+    "results/physical_window_vertical_control_rank.csv": "98cc00d9f5103b84242ebf1ecb8600dd6685285748d8f6c1e47fc139a04f080d",
+    "results/report.json": "23bbcc28632d5831f1cd8d8b46c4dd4cd18d456121491a00a0792b560a1905fa"
+  },
+  "schema": "SHA256-relative-files-v1"
+}
