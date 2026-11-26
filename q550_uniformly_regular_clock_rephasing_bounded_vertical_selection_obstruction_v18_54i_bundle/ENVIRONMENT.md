@@ -1,0 +1,1 @@
+Python 3.13; NumPy, SciPy, Matplotlib; `OPENBLAS_NUM_THREADS=1`; Linux bash and zipfile. Parent ZIP: authenticated v18.54h-r1 sendback. External drive phase held fixed during state partial differentiation. Heavy Q550 runs should occur on user's server. Scripts and comments are in English. Full archive SHA-256 source and output manifests verified after writing.

@@ -1,0 +1,106 @@
+{
+  "version": "Q550-v18.54i",
+  "decision": "UNIFORMLY_C2_SMALL_CLOCKS_PRESERVE_BOUNDED_VERTICAL_OBSTRUCTION__C1_ONLY_CURVATURE_ESCAPE_IS_NOT_REGULAR__NO_UNIQUE_MATERIAL_CLOCK",
+  "parent_r1_zip_sha256": "6e2fd6ce58845dc8aca399eb944449559c5f87e0600ee5273500dd7e789dc7c2",
+  "n_cases": 6,
+  "n_physical_nodes": 108,
+  "n_regular_family_rows": 5292,
+  "n_regular_bounded_cap_rows": 21168,
+  "n_nonuniform_chirp_rows": 864,
+  "n_localized_curvature_rows": 324,
+  "n_independent_fd_rows": 36,
+  "n_new_nonlinear_ivps": 0,
+  "n_new_linear_jacobi_ivps": 0,
+  "min_baseline_source": 3.3391513167200437,
+  "minimum_original_clock_rate": 1.6791184737152969,
+  "minimum_regular_monotonic_sufficient_margin": 1.5392138289800685,
+  "max_coordinate_covariance_defect": 5.063998284644653e-16,
+  "max_independent_nonlinear_gradient_fd": 4.114275774303295e-08,
+  "max_h_r1_affine_replay_difference": 0.0,
+  "minimum_regular_source_at_smallest_epsilon": 3.3389437215488176,
+  "minimum_bounded_residual_at_smallest_epsilon_cap_1000": 3.048749204368613,
+  "anchor_case": "original__shared",
+  "anchor_xi": 14.471,
+  "anchor_q": [
+    -1.1399485258997604,
+    -1.2990033963133973,
+    0.11783288657423602,
+    0.019415658598603322,
+    0.5028571249426362
+  ],
+  "anchor_curvature_H_fro": 3.37536496306155,
+  "anchor_curvature_counterexample_max_source_residual": 4.849173000755247e-19,
+  "anchor_curvature_counterexample_max_control": 9.410162732478325e-39,
+  "ancestor": {
+    "parent_r1": {
+      "SOURCE_MANIFEST.json": 15,
+      "OUTPUT_MANIFEST.json": 12
+    },
+    "parent_h": {
+      "SOURCE_MANIFEST.json": 16,
+      "OUTPUT_MANIFEST.json": 11
+    },
+    "parent_g": {
+      "SOURCE_MANIFEST.json": 15,
+      "OUTPUT_MANIFEST.json": 10
+    },
+    "parent_f": {
+      "SOURCE_MANIFEST.json": 16,
+      "OUTPUT_MANIFEST.json": 9
+    },
+    "parent_e": {
+      "SOURCE_MANIFEST.json": 16,
+      "OUTPUT_MANIFEST.json": 14
+    },
+    "parent_d": {
+      "SOURCE_MANIFEST.json": 15,
+      "OUTPUT_MANIFEST.json": 15
+    },
+    "parent_c": {
+      "SOURCE_MANIFEST.json": 15,
+      "OUTPUT_MANIFEST.json": 8
+    },
+    "parent_b": {
+      "SOURCE_MANIFEST.json": 16,
+      "OUTPUT_MANIFEST.json": 11
+    },
+    "parent_a": {
+      "SOURCE_MANIFEST.json": 15,
+      "OUTPUT_MANIFEST.json": 10
+    },
+    "y": {
+      "SOURCE_MANIFEST.json": 15,
+      "OUTPUT_MANIFEST.json": 8
+    },
+    "x": {
+      "SOURCE_MANIFEST.json": 14,
+      "OUTPUT_MANIFEST.json": 9
+    },
+    "w": {
+      "SOURCE_MANIFEST.json": 13,
+      "OUTPUT_MANIFEST.json": 7
+    },
+    "v": {
+      "SOURCE_MANIFEST.json": 14,
+      "OUTPUT_MANIFEST.json": 10
+    },
+    "u": {
+      "SOURCE_MANIFEST.json": 14,
+      "OUTPUT_MANIFEST.json": 8
+    },
+    "t": {
+      "SOURCE_MANIFEST.json": 13,
+      "OUTPUT_MANIFEST.json": 7
+    }
+  },
+  "limitations": [
+    "Sampled-node bounds are not certified interval enclosures between nodes; the algebraic inequality holds at each state where its hypotheses hold.",
+    "Uniform C2-small means global bounded gradient and Hessian of the user-defined f family; it is not an inference of a unique physical clock.",
+    "Bounded correction uses the Euclidean Frobenius norm on the declared 5x5 vertical-control matrix.",
+    "Curvature-engineered Gaussian bump is a constructed counterexample localized at one physical node; its gradient vanishes there but its Hessian does not tend to zero.",
+    "Chirped clocks are C1-small but not uniformly C2-small; they are counterfactual diagnostics, not identified physical time observables.",
+    "The external forcing phase is frozen in state variations as in authenticated parent; physical 11D trajectories are interpolated.",
+    "No Jacobi or nonlinear IVPs are integrated in this audit; finite-horizon limits were already reconciled in parent h-r1.",
+    "No global monotonicity certificate off the observed physical trajectories and no physical/material unique-clock certificate are claimed."
+  ]
+}

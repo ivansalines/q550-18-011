@@ -1,0 +1,7 @@
+case,nodes,minimum_baseline_source,minimum_uniform_monotonic_margin,maximum_covariance_defect,domain
+autonomous__autonomous,18,3.3391513167200437,1.5392138289800685,5.015391280604298e-16,physical_window_nodes_only
+autonomous__original,18,3.3391521272573894,1.5392146337871202,5.015256121163335e-16,physical_window_nodes_only
+autonomous__shared,18,3.3391517221361386,1.5392142313985195,5.063828969100836e-16,physical_window_nodes_only
+original__autonomous,18,3.3391606326950622,1.5392160550762064,5.063998284644653e-16,physical_window_nodes_only
+original__original,18,3.3391614339906344,1.5392168578186842,5.036290899864603e-16,physical_window_nodes_only
+original__shared,18,3.3391610334754733,1.5392164564646058,4.835718545459962e-16,physical_window_nodes_only

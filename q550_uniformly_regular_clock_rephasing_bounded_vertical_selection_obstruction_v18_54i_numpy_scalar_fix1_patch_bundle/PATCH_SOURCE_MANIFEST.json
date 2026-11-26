@@ -1,0 +1,8 @@
+{
+  "files": {
+    "README.md": "8f3a5a57a2191e17693006db4067369cf639c9fb2d5d1f263d62fe1df314f471",
+    "run_fix1.sh": "5b68c1ace42e252e20245c44a76090440bcb40ab07cea1e0876bef3d87a1d8ca",
+    "test_numpy_scalar_regression.py": "8412ecabbdbeb3b9df9159c412361c2dc549ec83b2f61ef09004a69f7bb08d20",
+    "apply_fix1.py": "132ca4d3be0adc34f649414cea10f8dbc59577da955905504b61ff9870ac1839"
+  }
+}

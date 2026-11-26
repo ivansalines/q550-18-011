@@ -1,0 +1,56 @@
+{
+  "version": "Q550-v18.54i",
+  "parent_r1_filename": "v18_54h_r1_authenticated_server_sendback.zip",
+  "parent_r1_sha256": "6e2fd6ce58845dc8aca399eb944449559c5f87e0600ee5273500dd7e789dc7c2",
+  "xi_start": 13.05,
+  "xi_end": 25.6,
+  "epsilons": [
+    0.1,
+    0.03,
+    0.01,
+    0.003,
+    0.001,
+    0.0003,
+    0.0001
+  ],
+  "correction_caps": [
+    1,
+    10,
+    100,
+    1000
+  ],
+  "regular_families": [
+    "affine_q1",
+    "affine_q5",
+    "sin_q1_k2",
+    "sin_q5_k1",
+    "tanh_q1",
+    "rational_q5",
+    "cross_sine_q1_q5"
+  ],
+  "high_frequency_epsilons": [
+    0.1,
+    0.03,
+    0.01,
+    0.003
+  ],
+  "high_frequency_families": [
+    "chirp_q1",
+    "chirp_q5"
+  ],
+  "adversarial_bump_widths": [
+    0.05,
+    0.02,
+    0.008
+  ],
+  "anchor_case": "original__shared",
+  "anchor_xi": 14.471,
+  "finite_diff_steps": [
+    1e-05,
+    3e-06
+  ],
+  "n_cases": 6,
+  "n_nodes_per_case": 18,
+  "n_new_linear_jacobi_ivps": 0,
+  "n_new_nonlinear_ivps": 0
+}

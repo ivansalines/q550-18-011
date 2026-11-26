@@ -1,0 +1,11 @@
+SOURCE_MANIFEST_PASS 16 files
+Traceback (most recent call last):
+  File "/root/elab1/hysteresis/q550_uniformly_regular_clock_rephasing_bounded_vertical_selection_obstruction_v18_54i_bundle/tests/test_synthetic.py", line 52, in <module>
+    if __name__=='__main__':test()
+                            ~~~~^^
+  File "/root/elab1/hysteresis/q550_uniformly_regular_clock_rephasing_bounded_vertical_selection_obstruction_v18_54i_bundle/tests/test_synthetic.py", line 23, in test
+    info=evaluate(A,J,DQ,L,N,u,s,a,H)
+  File "/root/elab1/hysteresis/q550_uniformly_regular_clock_rephasing_bounded_vertical_selection_obstruction_v18_54i_bundle/scripts/geometry_i.py", line 44, in evaluate
+    covariance_defect=covdef,clock_rate=float(s+float(a@u)),
+                                                ~~~~~^^^^^
+TypeError: only 0-dimensional arrays can be converted to Python scalars

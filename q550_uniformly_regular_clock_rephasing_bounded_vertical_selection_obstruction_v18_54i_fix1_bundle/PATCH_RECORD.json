@@ -1,0 +1,20 @@
+{
+  "fix": "v18.54i_numpy_scalar_fix1",
+  "original_zip_sha256": "2ce44ac7453d777bd366f67eba7f23ed250710f1209ecd64c035f93068927c8b",
+  "original_source_manifest_sha256": "58d7f08916d598cb083d470a3504e129eacc2a6ab06a777bb96ae16fdb73f196",
+  "original_geometry_sha256": "5ebc710e0710cdea68c481237520d9305f64049e55c7a9cf2edde08dc171b32d",
+  "patched_geometry_sha256": "bfcdec86e4159e20475539ef67404d5bde650cec73c5877fd3b5130a977dab89",
+  "original_launcher_sha256": "cadd6a4e1322b587e689d21443748059c10c9577c170bf7b158eb0e034a92beb",
+  "patched_launcher_sha256": "be5f40d6b063dd76525b3b4371d0e9f7f6e315df278cd7a97468409dba630925",
+  "preserves_original": true,
+  "new_nonlinear_integrations": 0,
+  "modified_files": [
+    "scripts/geometry_i.py",
+    "scripts/run_on_server.sh"
+  ],
+  "added_files": [
+    "tests/test_numpy_scalar_regression.py",
+    "FIX1_CHANGELOG.md",
+    "PATCH_RECORD.json"
+  ]
+}

@@ -1,0 +1,16 @@
+{
+  "files": {
+    "results/physical_window_uniform_C2_clock_families.csv": "47e22b79979ea4d2651a149bfa026847dbb142196b72f85f06b84e243355d85d",
+    "results/physical_window_uniform_C2_bounded_residuals.csv": "6a052a7f8a2e2f46d2e9209e479cdad8e7619011399bbe93bc6287a1f96ea59e",
+    "results/physical_window_nonuniform_chirp_counterfactual.csv": "0c5aa9e35dda5fa9cfe8427e498c0ba846c0cf3c7ce478abe889dd36ed9319c1",
+    "results/physical_window_localized_curvature_counterexample.csv": "6ef0918f5a0d505c68bf2184759f72fbf9605b8be3500b546de02bafd6ef1a20",
+    "results/physical_window_independent_nonlinear_clock_fd.csv": "a7e0ba500f3d673dbf3c35f68092c9411896224c3a8e5a7f1aa3cea5dccb5f72",
+    "results/physical_window_case_summary.csv": "d2cd38f97f85fc7875f43241a0ce0eb782023285d72f903ce8b9225a3a98cc7b",
+    "results/report.json": "52427a4de2512216cbc270d5f52f7830a654fc98340154618d5af2e746f21ed9",
+    "results/SCIENTIFIC_REPORT_SERVER.md": "de633a1af3d616a5e4425ce64d25a04b400be89ab6823e8130b28353bb6d4592",
+    "results/uniform_C2_regular_clock_correction_cost.png": "e62d1ca44b886bf4ba742d0612e80d8d809c3ab94b584f018b9e5dee99ba73a2",
+    "results/uniform_C2_bounded_selection_lower_bounds.png": "9432de92bff3573af0fb419e2e627909e98db97702098fc4cbe5932c7e2ab2cb",
+    "results/localized_clock_curvature_counterexample.png": "6284e8faabe9da88e86df1eb1e0030f0e7ab3a1c6ead0bab947ea1a82b9a4c11"
+  },
+  "source_manifest_sha256": "0e5dfe40ac436e15054009dfc78a147d27128dd1c208062880c687370b427111"
+}

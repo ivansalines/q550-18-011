@@ -1,0 +1,23 @@
+{
+  "files": {
+    "ENVIRONMENT.md": "7137f8ed9d960957d89473d4e5e9a484c9201b2ab52f842bd665ed779f274503",
+    "FIX1_CHANGELOG.md": "77808d080880d36c050f7f763fe64e268af16c2bf1ad4b55a0190ab95c409870",
+    "MATHEMATICAL_PROTOCOL.md": "ec405f83b92d03643077e1220b0bb70ff1b6ff9aa324448916727bf777d6abde",
+    "PATCH_RECORD.json": "21878328f4ccf1e968d632ebeb4d0734dfce0bb0a4ac062765c622870d75039e",
+    "README.md": "1e12d53461dfd6e9f3e0e7696499c3b30150f0cf72894b41441ee9f189226a9e",
+    "SCIENTIFIC_DECISION_RULES.md": "750cc82a33b3fc288b321af9101ad9b4d94ab4f72db9f5eaeb2d1de49e77f2ab",
+    "inputs/v18_54h_r1_authenticated_server_sendback.zip": "6e2fd6ce58845dc8aca399eb944449559c5f87e0600ee5273500dd7e789dc7c2",
+    "inputs_config.json": "380077609a6bcd43bbf13ffbc582d110d56c6d699fe6c5bf599f2d0467b5b3fb",
+    "scripts/clock_families.py": "e7dc5de186e91d8019b1d8eea7e82a1cb40dc9ffd8ec281a4f5378d5740b2f08",
+    "scripts/geometry_i.py": "bfcdec86e4159e20475539ef67404d5bde650cec73c5877fd3b5130a977dab89",
+    "scripts/package_sendback.py": "8f3efe51059c7285431ec81c81621c56181c6b1a596860fbeb2525ce05276602",
+    "scripts/parent_r1.py": "4dcdef53ebec8a4c3898d7169a3c7aad605087fce164b227a75e6470af5db427",
+    "scripts/plot_i.py": "3cd754cdcc8926c963945189e8565ec9a0800ad34b9ad1ab88e13f9c98b6cac6",
+    "scripts/run_audit.py": "916fee8780ceb585d5b5da7e346a6c7618093f6b9586cf074cd5457b0b652e6d",
+    "scripts/run_on_server.sh": "be5f40d6b063dd76525b3b4371d0e9f7f6e315df278cd7a97468409dba630925",
+    "scripts/verify_manifest.py": "2eae4559eb52be3de6c9e42822689b6565615c51b44075fb1b6321b87ac5b494",
+    "tests/test_numpy_scalar_regression.py": "8412ecabbdbeb3b9df9159c412361c2dc549ec83b2f61ef09004a69f7bb08d20",
+    "tests/test_packaging.py": "ee02d6405ecd22400b08dcbde9c1d279a5d1c8a61c96fd1f6f85ee109c963e84",
+    "tests/test_synthetic.py": "105e8e60125f79f19a3c6a8056e7dc2ef4ab017ce97ee71758988bdbc1db1a98"
+  }
+}
