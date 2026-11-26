@@ -1,0 +1,72 @@
+{
+  "version": "Q550-v18.54a",
+  "scientific_decision": "ANALYTIC_CARTESIAN_ZERO_LAG_AND_FINITE_HORIZON_SCALING_SUPPORTED__LIFT_DEPENDENT_GENERATOR__NO_MATERIAL_HOLONOMY",
+  "finite_horizon_convergence_gate_pass": true,
+  "n_authentic_11d_traces": 6,
+  "n_new_nonlinear_ivps": 0,
+  "n_lift_cases": 12,
+  "n_horizon_rows": 72,
+  "n_sampled_matrix_nodes": 4392,
+  "horizons": [
+    0.07,
+    0.035,
+    0.0175,
+    0.00875,
+    0.004375,
+    0.0021875
+  ],
+  "max_cartesian_analytic_b0_fro": 8.993091966384238e-16,
+  "generalized_analytic_b0_mean_fro": [
+    0.34577984853085514,
+    0.34576574653955405,
+    0.34577362722414157,
+    0.34568624103883683,
+    0.3456741816433933,
+    0.3456810403900407
+  ],
+  "last_cartesian_dyadic_ratios": [
+    1.9994553874968855,
+    1.999455390062445,
+    1.999455388861049,
+    1.9994553820797234,
+    1.9994553847074503,
+    1.999455383428478
+  ],
+  "max_fitted_intercept_discrepancy": 4.1680888687143895e-07,
+  "max_variational_identity_error": 6.084171407340087e-10,
+  "max_gauge_pullback_error": 4.335682127779306e-16,
+  "ancestor_manifest_counts": {
+    "y": {
+      "SOURCE_MANIFEST.json": 15,
+      "OUTPUT_MANIFEST.json": 8
+    },
+    "x": {
+      "SOURCE_MANIFEST.json": 14,
+      "OUTPUT_MANIFEST.json": 9
+    },
+    "w": {
+      "SOURCE_MANIFEST.json": 13,
+      "OUTPUT_MANIFEST.json": 7
+    },
+    "v": {
+      "SOURCE_MANIFEST.json": 14,
+      "OUTPUT_MANIFEST.json": 10
+    },
+    "u": {
+      "SOURCE_MANIFEST.json": 14,
+      "OUTPUT_MANIFEST.json": 8
+    },
+    "t": {
+      "SOURCE_MANIFEST.json": 13,
+      "OUTPUT_MANIFEST.json": 7
+    }
+  },
+  "limitations": [
+    "A fixed Cartesian velocity lift forces the analytic projected zero-lag generator to zero by construction; this is not an independently observed material cancellation.",
+    "A fixed generalized velocity lift has a different infinitesimal generator; the choice of 5D-to-11D horizontal lift is not unique.",
+    "Finite-horizon fields use the authenticated midpoint frozen-Jacobian tangent approximation and interpolated trajectory, not an exact continuous-time variational propagator.",
+    "The external phase is reconstructed from the same authenticated 10D source used in v18.53z.",
+    "The SO(5) gauge test certifies algebraic covariance, not unique physical holonomy.",
+    "The formal continuation after xi=25.6 remains a limitation; no 11D material recurrence is established."
+  ]
+}

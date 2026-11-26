@@ -1,0 +1,14 @@
+{
+  "files": {
+    "results/SCIENTIFIC_REPORT_SERVER.md": "54140e81b498196ffe3f88603dcafe5f69efb0bc41be3ed52fb29f38017a5d14",
+    "results/analytic_generator_covariance.csv": "c110f72c581028fb0a10043f4786beb97d7e6b03d27a3105ea78b020d7f695b3",
+    "results/authentic_phase_source_checks.csv": "31f170d6cef71f0303994ee2ee4363728cba3e7eb247a5b991261949cb2cdc49",
+    "results/finite_horizon_spin_scaling.csv": "a4dbbde09ac74383df2b7d949c5d3210e7679e9a34cda05efab06893e3ae1f2f",
+    "results/pointwise_horizon_scaling.csv": "fb126b1be8d9a273a4c630e2e78288e4c977340f86008fbce502d6a669ec1dd1",
+    "results/report.json": "49c08c3bbba4780eee3eb9a17b88de3717fda7d97a244ce1b83f4672473bf304",
+    "results/zero_lag_and_finite_horizon_spin_matrices.npz": "1695326fb4a1dd85d401d2fd2e433d27f07915c1b33338d341718c951aad91f4",
+    "results/zero_lag_lift_limit_summary.csv": "52875a3a8d84e08a9c63686932dbaaba9c24fb9cdb46919628ef06e7dee9690f",
+    "results/zero_lag_spin_scaling_autonomous__original.png": "335f55a495a14933d5b9d0fa3126d3051eee1ab12ccff87b568f6a2ca7f3bb11",
+    "results/zero_lag_spin_scaling_original__shared.png": "c2a5a5767567753ffab91e3e0ba6fe1c4c339c6f76b36d505986574f6d4106f1"
+  }
+}

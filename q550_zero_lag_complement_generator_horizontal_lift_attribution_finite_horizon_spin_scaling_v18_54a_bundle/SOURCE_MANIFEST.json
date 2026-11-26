@@ -1,0 +1,19 @@
+{
+  "files": {
+    "ENVIRONMENT.md": "ce31fbd26bed5a2e80d60994810d6cd5ad78fc7a9276dc4898c935d2b0d8588c",
+    "LOCAL_PREFLIGHT_VALIDATION.md": "8216e0e1183268d49c18438ad9a09931afbac5cb490a30fc88b0f99f8d528634",
+    "MATHEMATICAL_PROTOCOL.md": "28db5dcad2887558e23250e0f2ce8fc548e9af50879f20e73e3ad48c2394f85e",
+    "README.md": "28e34d5a3c6fa2961fa43c77c83a168f14ab14a9f85683a82058cb97803b0ab8",
+    "SCIENTIFIC_DECISION_RULES.md": "8c8c1071ce042b62a836614b337f3bc6850d8caa0132e66f4a538bb344d938ac",
+    "inputs_config.json": "c23d25d2b0270edc3584a6e294ef4efbd13bfb31106227837a25abc2cde08e0a",
+    "scripts/package_sendback.py": "9d4072865d828659ac97a7958f44dd07017ceb990b59e92b7c096b469907eb7d",
+    "scripts/plot_scaling.py": "03287e2c290b82af7005e195cf73458148bbb71f76c0e97334058f2df77c941c",
+    "scripts/run_audit.py": "bd78aee6aeac5f31d8908e94fb52bb535b3934871b03b84717ab46e36e0beafb",
+    "scripts/run_on_server.sh": "b0dfc93da81f99302fdfa51a3c159a0bd5970d7a7063fc7efb8cb22f4b7fdd50",
+    "scripts/verify_ancestry.py": "08712c527304a45ec4cc73952500b08d4ba42853f86f0f97bae2ad09db3046a4",
+    "scripts/verify_manifest.py": "410b421a37fcf8b5d592bfb7115d513e24c8b2ba185fced9205f37359d14f4d6",
+    "scripts/zero_lag_math.py": "be47b827696f8578cc0028261277bffb7032a0ac0a851eb772c3fcd415766611",
+    "tests/test_packaging.py": "0a7ce00dd583eba6414277e5869632bdd3e781a0463709664977f999e2a833a8",
+    "tests/test_synthetic.py": "4db21de50245c14e02ffeb259ddf3bed7338910739e369370c77398f35bd14e8"
+  }
+}

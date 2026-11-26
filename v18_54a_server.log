@@ -1,0 +1,97 @@
+SOURCE_MANIFEST_PASS 15 files
+SYNTHETIC_ZERO_LAG_LIFT_GAUGE_SCALING_PASS
+SYNTHETIC_SENDBACK_PACKAGING_PASS
+AUTHENTIC_V1853Z_PARENT_PASS {'SOURCE_MANIFEST.json': 19, 'OUTPUT_MANIFEST.json': 9}
+AUTHENTIC_V1853Z_PARENT_PASS {'SOURCE_MANIFEST.json': 19, 'OUTPUT_MANIFEST.json': 9}
+HORIZON autonomous__autonomous fixed_cartesian_velocity h 0.07 mean_B 0.1168077 mean_B_minus_B0 0.1168077
+HORIZON autonomous__autonomous fixed_cartesian_velocity h 0.035 mean_B 0.058665237 mean_B_minus_B0 0.058665237
+HORIZON autonomous__autonomous fixed_cartesian_velocity h 0.0175 mean_B 0.029397094 mean_B_minus_B0 0.029397094
+HORIZON autonomous__autonomous fixed_cartesian_velocity h 0.00875 mean_B 0.014714606 mean_B_minus_B0 0.014714606
+HORIZON autonomous__autonomous fixed_cartesian_velocity h 0.004375 mean_B 0.0073613141 mean_B_minus_B0 0.0073613141
+HORIZON autonomous__autonomous fixed_cartesian_velocity h 0.0021875 mean_B 0.0036816596 mean_B_minus_B0 0.0036816596
+ZERO_LAG_LIFT autonomous__autonomous fixed_cartesian_velocity B0_mean 2.45043489e-16 fit_B0_error 2.258e-07 last_ratio 1.99946
+HORIZON autonomous__autonomous fixed_generalized_velocity h 0.07 mean_B 0.35844138 mean_B_minus_B0 0.062449538
+HORIZON autonomous__autonomous fixed_generalized_velocity h 0.035 mean_B 0.34911606 mean_B_minus_B0 0.031225967
+HORIZON autonomous__autonomous fixed_generalized_velocity h 0.0175 mean_B 0.34660639 mean_B_minus_B0 0.015616248
+HORIZON autonomous__autonomous fixed_generalized_velocity h 0.00875 mean_B 0.34597119 mean_B_minus_B0 0.0078093054
+HORIZON autonomous__autonomous fixed_generalized_velocity h 0.004375 mean_B 0.34581901 mean_B_minus_B0 0.0039049949
+HORIZON autonomous__autonomous fixed_generalized_velocity h 0.0021875 mean_B 0.34578522 mean_B_minus_B0 0.001952589
+ZERO_LAG_LIFT autonomous__autonomous fixed_generalized_velocity B0_mean 0.345779849 fit_B0_error 4.168e-07 last_ratio 1.99991
+CASE_COMPLETE autonomous__autonomous
+HORIZON autonomous__original fixed_cartesian_velocity h 0.07 mean_B 0.11680935 mean_B_minus_B0 0.11680935
+HORIZON autonomous__original fixed_cartesian_velocity h 0.035 mean_B 0.058666059 mean_B_minus_B0 0.058666059
+HORIZON autonomous__original fixed_cartesian_velocity h 0.0175 mean_B 0.029397505 mean_B_minus_B0 0.029397505
+HORIZON autonomous__original fixed_cartesian_velocity h 0.00875 mean_B 0.014714812 mean_B_minus_B0 0.014714812
+HORIZON autonomous__original fixed_cartesian_velocity h 0.004375 mean_B 0.0073614169 mean_B_minus_B0 0.0073614169
+HORIZON autonomous__original fixed_cartesian_velocity h 0.0021875 mean_B 0.003681711 mean_B_minus_B0 0.003681711
+ZERO_LAG_LIFT autonomous__original fixed_cartesian_velocity B0_mean 2.71548585e-16 fit_B0_error 2.257e-07 last_ratio 1.99946
+HORIZON autonomous__original fixed_generalized_velocity h 0.07 mean_B 0.35841491 mean_B_minus_B0 0.062452598
+HORIZON autonomous__original fixed_generalized_velocity h 0.035 mean_B 0.34909341 mean_B_minus_B0 0.03122752
+HORIZON autonomous__original fixed_generalized_velocity h 0.0175 mean_B 0.34658843 mean_B_minus_B0 0.015617029
+HORIZON autonomous__original fixed_generalized_velocity h 0.00875 mean_B 0.34595582 mean_B_minus_B0 0.0078096962
+HORIZON autonomous__original fixed_generalized_velocity h 0.004375 mean_B 0.34580452 mean_B_minus_B0 0.0039051904
+HORIZON autonomous__original fixed_generalized_velocity h 0.0021875 mean_B 0.345771 mean_B_minus_B0 0.0019526867
+ZERO_LAG_LIFT autonomous__original fixed_generalized_velocity B0_mean 0.345765747 fit_B0_error 4.168e-07 last_ratio 1.99991
+CASE_COMPLETE autonomous__original
+HORIZON autonomous__shared fixed_cartesian_velocity h 0.07 mean_B 0.11680852 mean_B_minus_B0 0.11680852
+HORIZON autonomous__shared fixed_cartesian_velocity h 0.035 mean_B 0.058665648 mean_B_minus_B0 0.058665648
+HORIZON autonomous__shared fixed_cartesian_velocity h 0.0175 mean_B 0.0293973 mean_B_minus_B0 0.0293973
+HORIZON autonomous__shared fixed_cartesian_velocity h 0.00875 mean_B 0.014714709 mean_B_minus_B0 0.014714709
+HORIZON autonomous__shared fixed_cartesian_velocity h 0.004375 mean_B 0.0073613655 mean_B_minus_B0 0.0073613655
+HORIZON autonomous__shared fixed_cartesian_velocity h 0.0021875 mean_B 0.0036816853 mean_B_minus_B0 0.0036816853
+ZERO_LAG_LIFT autonomous__shared fixed_cartesian_velocity B0_mean 2.86015358e-16 fit_B0_error 2.258e-07 last_ratio 1.99946
+HORIZON autonomous__shared fixed_generalized_velocity h 0.07 mean_B 0.35842834 mean_B_minus_B0 0.062451068
+HORIZON autonomous__shared fixed_generalized_velocity h 0.035 mean_B 0.34910517 mean_B_minus_B0 0.031226743
+HORIZON autonomous__shared fixed_generalized_velocity h 0.0175 mean_B 0.34659807 mean_B_minus_B0 0.015616638
+HORIZON autonomous__shared fixed_generalized_velocity h 0.00875 mean_B 0.34596428 mean_B_minus_B0 0.0078095008
+HORIZON autonomous__shared fixed_generalized_velocity h 0.004375 mean_B 0.34581258 mean_B_minus_B0 0.0039050926
+HORIZON autonomous__shared fixed_generalized_velocity h 0.0021875 mean_B 0.34577894 mean_B_minus_B0 0.0019526378
+ZERO_LAG_LIFT autonomous__shared fixed_generalized_velocity B0_mean 0.345773627 fit_B0_error 4.168e-07 last_ratio 1.99991
+CASE_COMPLETE autonomous__shared
+HORIZON original__autonomous fixed_cartesian_velocity h 0.07 mean_B 0.11680758 mean_B_minus_B0 0.11680758
+HORIZON original__autonomous fixed_cartesian_velocity h 0.035 mean_B 0.058665179 mean_B_minus_B0 0.058665179
+HORIZON original__autonomous fixed_cartesian_velocity h 0.0175 mean_B 0.029397066 mean_B_minus_B0 0.029397066
+HORIZON original__autonomous fixed_cartesian_velocity h 0.00875 mean_B 0.014714592 mean_B_minus_B0 0.014714592
+HORIZON original__autonomous fixed_cartesian_velocity h 0.004375 mean_B 0.0073613071 mean_B_minus_B0 0.0073613071
+HORIZON original__autonomous fixed_cartesian_velocity h 0.0021875 mean_B 0.0036816561 mean_B_minus_B0 0.0036816561
+ZERO_LAG_LIFT original__autonomous fixed_cartesian_velocity B0_mean 2.61044798e-16 fit_B0_error 2.259e-07 last_ratio 1.99946
+HORIZON original__autonomous fixed_generalized_velocity h 0.07 mean_B 0.3583491 mean_B_minus_B0 0.062449301
+HORIZON original__autonomous fixed_generalized_velocity h 0.035 mean_B 0.34902514 mean_B_minus_B0 0.031225871
+HORIZON original__autonomous fixed_generalized_velocity h 0.0175 mean_B 0.34651437 mean_B_minus_B0 0.015616202
+HORIZON original__autonomous fixed_generalized_velocity h 0.00875 mean_B 0.34587817 mean_B_minus_B0 0.0078092823
+HORIZON original__autonomous fixed_generalized_velocity h 0.004375 mean_B 0.34572559 mean_B_minus_B0 0.0039049832
+HORIZON original__autonomous fixed_generalized_velocity h 0.0021875 mean_B 0.34569168 mean_B_minus_B0 0.0019525831
+ZERO_LAG_LIFT original__autonomous fixed_generalized_velocity B0_mean 0.345686241 fit_B0_error 4.159e-07 last_ratio 1.99991
+CASE_COMPLETE original__autonomous
+HORIZON original__original fixed_cartesian_velocity h 0.07 mean_B 0.11680922 mean_B_minus_B0 0.11680922
+HORIZON original__original fixed_cartesian_velocity h 0.035 mean_B 0.058666001 mean_B_minus_B0 0.058666001
+HORIZON original__original fixed_cartesian_velocity h 0.0175 mean_B 0.029397477 mean_B_minus_B0 0.029397477
+HORIZON original__original fixed_cartesian_velocity h 0.00875 mean_B 0.014714798 mean_B_minus_B0 0.014714798
+HORIZON original__original fixed_cartesian_velocity h 0.004375 mean_B 0.0073614099 mean_B_minus_B0 0.0073614099
+HORIZON original__original fixed_cartesian_velocity h 0.0021875 mean_B 0.0036817075 mean_B_minus_B0 0.0036817075
+ZERO_LAG_LIFT original__original fixed_cartesian_velocity B0_mean 2.38029755e-16 fit_B0_error 2.258e-07 last_ratio 1.99946
+HORIZON original__original fixed_generalized_velocity h 0.07 mean_B 0.35832294 mean_B_minus_B0 0.062452361
+HORIZON original__original fixed_generalized_velocity h 0.035 mean_B 0.34900339 mean_B_minus_B0 0.031227425
+HORIZON original__original fixed_generalized_velocity h 0.0175 mean_B 0.34649795 mean_B_minus_B0 0.015616983
+HORIZON original__original fixed_generalized_velocity h 0.00875 mean_B 0.34586468 mean_B_minus_B0 0.007809673
+HORIZON original__original fixed_generalized_velocity h 0.004375 mean_B 0.34571311 mean_B_minus_B0 0.0039051787
+HORIZON original__original fixed_generalized_velocity h 0.0021875 mean_B 0.34567949 mean_B_minus_B0 0.0019526808
+ZERO_LAG_LIFT original__original fixed_generalized_velocity B0_mean 0.345674182 fit_B0_error 4.16e-07 last_ratio 1.99991
+CASE_COMPLETE original__original
+HORIZON original__shared fixed_cartesian_velocity h 0.07 mean_B 0.1168084 mean_B_minus_B0 0.1168084
+HORIZON original__shared fixed_cartesian_velocity h 0.035 mean_B 0.05866559 mean_B_minus_B0 0.05866559
+HORIZON original__shared fixed_cartesian_velocity h 0.0175 mean_B 0.029397271 mean_B_minus_B0 0.029397271
+HORIZON original__shared fixed_cartesian_velocity h 0.00875 mean_B 0.014714695 mean_B_minus_B0 0.014714695
+HORIZON original__shared fixed_cartesian_velocity h 0.004375 mean_B 0.0073613585 mean_B_minus_B0 0.0073613585
+HORIZON original__shared fixed_cartesian_velocity h 0.0021875 mean_B 0.0036816818 mean_B_minus_B0 0.0036816818
+ZERO_LAG_LIFT original__shared fixed_cartesian_velocity B0_mean 2.76570936e-16 fit_B0_error 2.259e-07 last_ratio 1.99946
+HORIZON original__shared fixed_generalized_velocity h 0.07 mean_B 0.35833622 mean_B_minus_B0 0.062450831
+HORIZON original__shared fixed_generalized_velocity h 0.035 mean_B 0.34901469 mean_B_minus_B0 0.031226648
+HORIZON original__shared fixed_generalized_velocity h 0.0175 mean_B 0.34650681 mean_B_minus_B0 0.015616592
+HORIZON original__shared fixed_generalized_velocity h 0.00875 mean_B 0.3458722 mean_B_minus_B0 0.0078094776
+HORIZON original__shared fixed_generalized_velocity h 0.004375 mean_B 0.34572016 mean_B_minus_B0 0.0039050809
+HORIZON original__shared fixed_generalized_velocity h 0.0021875 mean_B 0.34568641 mean_B_minus_B0 0.001952632
+ZERO_LAG_LIFT original__shared fixed_generalized_velocity B0_mean 0.34568104 fit_B0_error 4.159e-07 last_ratio 1.99991
+CASE_COMPLETE original__shared
+V1854A ANALYTIC_CARTESIAN_ZERO_LAG_AND_FINITE_HORIZON_SCALING_SUPPORTED__LIFT_DEPENDENT_GENERATOR__NO_MATERIAL_HOLONOMY CASES 12 HORIZON_ROWS 72
+SENDBACK_PACKAGED /root/elab1/hysteresis/q550_zero_lag_complement_generator_horizontal_lift_attribution_finite_horizon_spin_scaling_v18_54a_bundle_server_sendback.zip OUTPUTS 10

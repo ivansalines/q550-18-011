@@ -1,0 +1,32 @@
+{
+  "version": "Q550-v18.54a-Zero-Lag-Complement-Generator-Horizontal-Lift-Attribution-Finite-Horizon-Spin-Scaling-Audit",
+  "parent_z_filename": "v18_53z_authenticated_server_sendback.zip",
+  "parent_z_sha256": "8d7c12b7fe497c4a79601552fa161aa106f77bc5f401cb809fa8a57ff1cabdfe",
+  "parameters": {
+    "phi0": 0.0,
+    "e_reserve": 0.01,
+    "gamma_rho": 0.3,
+    "barrier_B": 0.3,
+    "mu_x": 0.05,
+    "gamma_x": 0.3,
+    "m_x": 1.0
+  },
+  "phase_source_max_error": 1e-06,
+  "speed_floor": 0.1,
+  "cartesian_zero_tolerance": 1e-10,
+  "variational_identity_tolerance": 0.0002,
+  "horizons_xi": [
+    0.07,
+    0.035,
+    0.0175,
+    0.00875,
+    0.004375,
+    0.0021875
+  ],
+  "probe_nodes": 61,
+  "probe_nodes_smoke": 5,
+  "formal_clock_boundary": 25.6,
+  "fit_intercept_tolerance_abs": 0.001,
+  "last_ratio_min": 1.5,
+  "last_ratio_max": 2.5
+}
