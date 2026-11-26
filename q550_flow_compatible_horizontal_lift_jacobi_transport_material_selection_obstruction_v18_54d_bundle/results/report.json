@@ -1,0 +1,74 @@
+{
+  "version": "Q550-v18.54d",
+  "n_cases": 6,
+  "n_local_rows": 2196,
+  "n_finite_rows": 1872,
+  "n_new_nonlinear_11d_ivps": 0,
+  "n_jacobi_linear_ivps": 312,
+  "parent_54c_replay_max_spin_error": null,
+  "parent_54c_replay_status": "PASS during original run; exact maximum was not archived before report crash",
+  "max_gauge_defect": 3.150076935271614e-15,
+  "max_trace_model_dynamics_residual": 1.843396455675921e-08,
+  "report_key_recovery": "max_trace_model_dynamics_residual populated from archived trace_model_tangent_residual",
+  "max_local_model_trace_defect": 2.0940076641692797e-07,
+  "min_local_model_C": 48.486274622916156,
+  "max_local_model_C": 48.854212639497085,
+  "max_flow_phase_obstruction": 0.2437436922123344,
+  "max_projected_q_condition": 1.2263813754572734,
+  "decision": "TRACE_CONDITIONED_JACOBI_FLOW_COMPATIBILITY_DIAGNOSTIC__INITIAL_LIFT_DEPENDENCE__NO_UNIQUE_MATERIAL_CONNECTION",
+  "parent": {
+    "parent_c": {
+      "SOURCE_MANIFEST.json": 15,
+      "OUTPUT_MANIFEST.json": 8
+    },
+    "parent_b": {
+      "SOURCE_MANIFEST.json": 16,
+      "OUTPUT_MANIFEST.json": 11
+    },
+    "parent_a": {
+      "SOURCE_MANIFEST.json": 15,
+      "OUTPUT_MANIFEST.json": 10
+    },
+    "y": {
+      "SOURCE_MANIFEST.json": 15,
+      "OUTPUT_MANIFEST.json": 8
+    },
+    "x": {
+      "SOURCE_MANIFEST.json": 14,
+      "OUTPUT_MANIFEST.json": 9
+    },
+    "w": {
+      "SOURCE_MANIFEST.json": 13,
+      "OUTPUT_MANIFEST.json": 7
+    },
+    "v": {
+      "SOURCE_MANIFEST.json": 14,
+      "OUTPUT_MANIFEST.json": 10
+    },
+    "u": {
+      "SOURCE_MANIFEST.json": 14,
+      "OUTPUT_MANIFEST.json": 8
+    },
+    "t": {
+      "SOURCE_MANIFEST.json": 13,
+      "OUTPUT_MANIFEST.json": 7
+    }
+  },
+  "recovery": {
+    "mode": "existing_outputs_only",
+    "fix": "v18.54d-report-key-fix1",
+    "numeric_csv_npz_unchanged": true,
+    "jacobi_ivps_repeated": 0,
+    "nonlinear_ivps_repeated": 0,
+    "original_error": "KeyError: 'trace_model_dynamics_residual'"
+  },
+  "limitations": [
+    "The Jacobi propagator is integrated along authenticated *interpolated* Q550 trajectories; the model and interpolated tangent mismatch is reported explicitly.",
+    "The external forcing phase is reconstructed from archived 10D source and is frozen under state variations.",
+    "Flow-induced lifts are compatible by definition but depend on the chosen initial horizontal plane and may violate the passive material-clock convention.",
+    "The norm of a vertical defect depends on the declared 11D coordinates and lift choice; it is not an invariant material torsion.",
+    "All near-return windows beyond xi=25.6 are in the formal clock continuation, not independent observations.",
+    "No full physical state closure, unique material lift, or holonomy certificate is claimed.",
+    "The parent spin-replay maximum was checked during the original full run but not persisted before the report crash; no value is imputed."
+  ]
+}

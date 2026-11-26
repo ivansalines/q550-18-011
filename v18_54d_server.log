@@ -1,0 +1,24 @@
+SOURCE_MANIFEST_PASS 15 files
+SYNTHETIC_HORIZONTAL_JACOBI_SIGN_PHASE_GAUGE_PASS
+SYNTHETIC_PATHLIB_SENDBACK_PACKAGING_PASS
+AUTHENTIC_V1853Z_PARENT_PASS {'SOURCE_MANIFEST.json': 19, 'OUTPUT_MANIFEST.json': 9}
+AUTHENTIC_PARENT_A_Z_Y_X_W_V_U_T_PASS {'SOURCE_MANIFEST.json': 15, 'OUTPUT_MANIFEST.json': 10}
+AUTHENTIC_PARENT_B_A_Z_Y_X_W_V_U_T_PASS {'SOURCE_MANIFEST.json': 16, 'OUTPUT_MANIFEST.json': 11}
+AUTHENTIC_V1854C_B_A_Z_Y_X_W_V_U_T_PARENT_PASS {'SOURCE_MANIFEST.json': 15, 'OUTPUT_MANIFEST.json': 8}
+V1854D_CASE autonomous__autonomous local 366 finite 312 min_C_model 48.5051 max_trace_resid 1.84e-08
+V1854D_CASE autonomous__original local 366 finite 312 min_C_model 48.4863 max_trace_resid 1.843e-08
+V1854D_CASE autonomous__shared local 366 finite 312 min_C_model 48.4957 max_trace_resid 1.842e-08
+V1854D_CASE original__autonomous local 366 finite 312 min_C_model 48.5054 max_trace_resid 1.836e-08
+V1854D_CASE original__original local 366 finite 312 min_C_model 48.4865 max_trace_resid 1.84e-08
+V1854D_CASE original__shared local 366 finite 312 min_C_model 48.4959 max_trace_resid 1.838e-08
+Traceback (most recent call last):
+  File "/root/elab1/hysteresis/q550_flow_compatible_horizontal_lift_jacobi_transport_material_selection_obstruction_v18_54d_bundle/scripts/run_audit.py", line 253, in <module>
+    run(smoke=args.smoke)
+    ~~~^^^^^^^^^^^^^^^^^^
+  File "/root/elab1/hysteresis/q550_flow_compatible_horizontal_lift_jacobi_transport_material_selection_obstruction_v18_54d_bundle/scripts/run_audit.py", line 221, in run
+    max_trace_model_dynamics_residual=max(r['trace_model_dynamics_residual'] for r in numeric),
+                                      ~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/root/elab1/hysteresis/q550_flow_compatible_horizontal_lift_jacobi_transport_material_selection_obstruction_v18_54d_bundle/scripts/run_audit.py", line 221, in <genexpr>
+    max_trace_model_dynamics_residual=max(r['trace_model_dynamics_residual'] for r in numeric),
+                                          ~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+KeyError: 'trace_model_dynamics_residual'

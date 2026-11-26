@@ -1,0 +1,19 @@
+{
+  "files": {
+    "results/report.json": "9024edd3cfd11a2270ea1f7d5020b2bc7f296e75d0d84b1027daa032bfaef75a",
+    "results/SCIENTIFIC_REPORT_SERVER.md": "471659958dbc8efce5a8f8f24f7f72680ee974c0cbc8a71a531a30e2aa0b0ebd",
+    "results/flow_local_horizontal_defects.csv": "bca9d08b0bcd1fdb36ef0107e99b65ddd19ef49719577ccbac80f2b40342cfe0",
+    "results/flow_finite_horizon_jacobi_defects.csv": "93712a84f473bb341e6fa8816037f16bb86abd53877aa60d9612115361b02684",
+    "results/flow_case_lift_summary.csv": "cd8f35a4942da979d141434bc5d9aa6fc69152f6bbb7303e5d9d53ea49fbf3ce",
+    "results/flow_model_trace_consistency.csv": "86868490e1da58b162007c9019eff0a7ef214c0d419ba1aa536078697875439f",
+    "results/flow_passive_covariance.csv": "cabb6005eb954c5e1194c1580f896e28e9714f7d5b14b4b147c4638e2148b631",
+    "results/flow_horizontal_matrices_11d.npz": "4dda3032f2eb037bf57d63edfc2d9ee05fa59bdfce53b6b985700bb8f60ac9a9",
+    "results/flow_local_generator_by_lift.png": "3e5a999635ff93edd82b3f69a7b26aaa72642ac5c2ca93151ccb532d9ed87df3",
+    "results/flow_jacobi_obstruction_original__shared.png": "358fd46ba20ce630326e98b8468777bf2e6cab68f89cb8a2944cd126d9b634ae",
+    "results/flow_jacobi_obstruction_original__original.png": "2cff6d72bd6f37de59df7b8ab32b60cd30fd3807c0e32ede00772e4276c9c58e",
+    "results/flow_jacobi_obstruction_original__autonomous.png": "814070a011d3c6d2c788d2c13ad14dcd005da0e7a96de5aeb0c1b0a578a5a176",
+    "results/flow_jacobi_obstruction_autonomous__shared.png": "8af4b3b0d129ab28e844b283cfa0cea468ba74c8d5def666346bc161a5cbf38a",
+    "results/flow_jacobi_obstruction_autonomous__original.png": "2a5f08d94dc289961f262f09e55c126d5f32021aaf69386d7224116c22ef4eac",
+    "results/flow_jacobi_obstruction_autonomous__autonomous.png": "0fd35bb19f9c52ec199f88743e6c59b532010c094d40faf49bdc1952b77fc41b"
+  }
+}

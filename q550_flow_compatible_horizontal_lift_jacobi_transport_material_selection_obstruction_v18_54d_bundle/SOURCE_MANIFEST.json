@@ -1,0 +1,20 @@
+{
+  "version": "Q550-v18.54d",
+  "files": {
+    "ENVIRONMENT.md": "1f16ae9e796a680ced470aea61d683c606b53baac25dcb86bf1606d733ebc863",
+    "MATHEMATICAL_PROTOCOL.md": "6fcc1d940855495f2c7355ba2e1eec736eb0885e20821d1e35ce072eb17db630",
+    "README.md": "75227104598d4b30c91e9db5c3097321c226df2f3e84b5dbbac1efe3274f9b85",
+    "SCIENTIFIC_DECISION_RULES.md": "c55eb18896227e6faf961bbcbea53c42c4164adecb780130ca9dd7bf91accb32",
+    "inputs/v18_54c_authenticated_server_sendback.zip": "c2a6f866ad9a4a9719c1f1aa030e8dd4145f8a104439377b2f67116fc046c297",
+    "inputs_config.json": "fa1e5719c8adc738dd47107225ef9f03663f3cd21649eda676e769c00cdbd5ac",
+    "scripts/flow_geometry.py": "7085c7b644c8b13592bdbb574e680b05af88a53f2bbdaf3bd129bb615295359e",
+    "scripts/package_sendback.py": "216d017c70ab2ee640846a000de72545a914f6a06f4b88c2bbbd81ca6e515f5f",
+    "scripts/plot_summary.py": "3001d45ff4bc25b9fea4a472981de60cc6909a16958a4cb28bd2fdddbbad1326",
+    "scripts/run_audit.py": "91c88e3048213aae13ffb497e8c1abf8934ced8a0bebd6da258967952ebd2e30",
+    "scripts/run_on_server.sh": "b0ab9501b29d985278f66b7771c1293d726d60249a58f491211663cbb69ba423",
+    "scripts/verify_ancestry.py": "79f88d8c3fc4706bc41cf5236fe8aefb2cf2470f36f79d08262ad871fce660fd",
+    "scripts/verify_manifest.py": "5086f87396602c160df08383814ff9217de074663d43434988d7792a9a14cafb",
+    "tests/test_packaging.py": "aa3eddf2e897930ccacd2c21d0d163b8796e2d0aed56f09f0827327608cb64d1",
+    "tests/test_synthetic.py": "bdb45367a48f8fa4f4e6867c7e6d0f2721c69277da6fb5561a53b7783a5d5d92"
+  }
+}

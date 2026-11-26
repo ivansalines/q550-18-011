@@ -1,0 +1,11 @@
+{
+  "files": {
+    "run_recovery.sh": "2c43ff269489e546e78e332d1f361ded61574c4854fb6c2bab5372db60f82db1",
+    "README.md": "d9b3210638fe05630b80829717eb52a26c658811b8e92d7a39b116e64b6209d3",
+    "FIX1_CHANGELOG.md": "77108641cbc751072c138a1c7518ab988962b7326ebe876eb2b1155a27e44466",
+    "scripts/recover_existing_results.py": "ba8fa25576ed5ef230f1366f8a90240679934a36bc546e80daf0de1a728768c4",
+    "tests/test_recovery.py": "3ad93c7c82e735b5ed661e3205be2fcba3291851932b03d0d14e38643d64a4c1",
+    "tests/fixtures/package_sendback.py": "216d017c70ab2ee640846a000de72545a914f6a06f4b88c2bbbd81ca6e515f5f",
+    "tests/fixtures/plot_summary.py": "3001d45ff4bc25b9fea4a472981de60cc6909a16958a4cb28bd2fdddbbad1326"
+  }
+}

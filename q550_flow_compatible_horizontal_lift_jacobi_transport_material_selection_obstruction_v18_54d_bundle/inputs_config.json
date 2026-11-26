@@ -1,0 +1,22 @@
+{
+  "version":"Q550-v18.54d-Flow-Compatible-Horizontal-Lift-Jacobi-Transport-Material-Selection-Obstruction",
+  "parent_c_filename":"v18_54c_authenticated_server_sendback.zip",
+  "parent_c_sha256":"c2a6f866ad9a4a9719c1f1aa030e8dd4145f8a104439377b2f67116fc046c297",
+  "probe_nodes":61,
+  "smoke_nodes":3,
+  "finite_nodes_per_case":13,
+  "finite_nodes_smoke":2,
+  "horizons_xi":[0.00875,0.0175,0.035,0.07],
+  "smoke_horizons_xi":[0.00875,0.0175],
+  "derivative_eps":1e-5,
+  "jacobi_rtol":1e-9,
+  "jacobi_atol":1e-11,
+  "max_parent_replay_b0_difference":1e-9,
+  "max_lift_identity_defect":1e-9,
+  "max_covariance_defect":1e-9,
+  "max_flow_induced_right_inverse_defect":1e-9,
+  "max_local_vertical_projection_error":1e-9,
+  "max_finite_vertical_projection_error":1e-9,
+  "monitor_trace_model_residual":true,
+  "scope":"Trace-conditioned Jacobi transport along archived 11D Q550 states; no independent material selection, no new nonlinear dynamics or material holonomy."
+}
