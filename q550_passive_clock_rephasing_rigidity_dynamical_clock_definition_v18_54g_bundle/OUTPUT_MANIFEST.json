@@ -1,0 +1,15 @@
+{
+  "files": {
+    "results/SCIENTIFIC_REPORT_SERVER.md": "6c0e0599d43f94402a538db1b61219aa1b15157338c05de84c88fd5be79927e0",
+    "results/clock_rephasing_correction_singularity.png": "b80d601a4445a6dc79b0e2b0dccaaca82033bd81759acce3bfb0deb3057d6da6",
+    "results/clock_rephasing_finite_jacobi.png": "c77dcead300f0c54de86ae97ace57ec5b9c8f8f2bb8e70d5632a37635a0fb6df",
+    "results/clock_rephasing_vertical_control.png": "2cc7cdd8da61b7cbf5b091d7f59212c2c2ba356c11c0c9e6d80a9a4f09155122",
+    "results/physical_window_clock_rephasing_case_summary.csv": "b61b025d0abb6b996269c7160743d83f06a7fa8417c6c9f3d5ab7bb4a866de4c",
+    "results/physical_window_clock_rephasing_nodes.csv": "eb490deca37e823d73443e99ec11e677f972f95d3ab2f7b9815a287f838a320f",
+    "results/physical_window_rephasing_baseline_replay.csv": "f0921bd05e7aec6c5327f8975bdca2735581357072692ad26ab4a5743bc56f1a",
+    "results/physical_window_rephasing_finite_jacobi.csv": "7678c3e1eeba19f6a3329a33fe6d9e2656669a8114a79abfcd1f88c4919b75b4",
+    "results/physical_window_rephasing_matrices.npz": "2b6dcb4cd7134b8fced6b6c41206b699063e37fdf4598f6f436c42fd928c5d08",
+    "results/report.json": "885fe25e90b1f61d0d7e61284c3249170b643c7934b95003f9a82d2b89edddf4"
+  },
+  "schema": "SHA256-relative-files-v1"
+}

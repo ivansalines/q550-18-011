@@ -1,0 +1,15 @@
+{
+  "files": {
+    "ENVIRONMENT.md": "b019732fce56bffdb6f4059f858baca8b3c3472e6b6c8c547d299db00f54bbf5",
+    "FIX1_CHANGELOG.md": "e94c4a75e28455ced6f1430854bd21c8daa6c16d2523261646681b94aebdef2d",
+    "README.md": "195f0545d65710b622ef39965cd72b0b1db9fc51d19cef7407b46bd114010d54",
+    "fixtures/package_sendback.py": "9d2f3ca6e912a626c719f0829475a2c25ff39e335ba679317dfc15d6aca98bb2",
+    "fixtures/plot_summary.py": "0d545a990ee42a855be7e5613e49cc53555d6f11e596aebe693cd017cc830b1e",
+    "fixtures/verify_manifest.py": "1a6ac1a6b12e0c72ad3bf28070eb86e2beb80fb69863c9146f60a5e2bf4cdabf",
+    "run_recovery.sh": "f45ef7c83230ae080cd5e2603e331031b66b1564b3ce0d6d8b5c7f87167bd323",
+    "scripts/recover_existing_results.py": "e50a2a42ef23f0b9fb55f0fa067fd5b0811f6515f260a01a484b62a68ab9ada1",
+    "scripts/verify_patch_manifest.py": "5b65212251697d41b67899ae004cc22075e0a95baf5b3675753e533028f2261a",
+    "tests/test_synthetic_recovery.py": "188563e025eaa58110adc42626d98e5805362874ace98e94540ff4fd2dcbc6ea"
+  },
+  "schema": "SHA256-relative-files-v1"
+}

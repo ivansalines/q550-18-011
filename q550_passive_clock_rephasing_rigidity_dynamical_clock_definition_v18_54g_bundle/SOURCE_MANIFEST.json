@@ -1,0 +1,20 @@
+{
+  "files": {
+    "ENVIRONMENT.md": "e2ed1af7edb588164dcd8df01fa1493f35c617554d1be7049f5a0fd7743a4069",
+    "MATHEMATICAL_PROTOCOL.md": "84c9a4d29294668f8f6b97d745e91e04ea1ad46c0a7a55e838ec706461004974",
+    "README.md": "9b8d51b7931b178355b95acfe60b777418526d6cec7350fe80c2b984792215d9",
+    "SCIENTIFIC_DECISION_RULES.md": "abb1c01abc45d96efd08d54544f7b41a6d8db3e44328f8e071b503e2d17bf4ae",
+    "inputs/v18_54f_fix1_authenticated_server_sendback.zip": "a93122b6a123ad59f438398e98b148ed9bd028af54379fd34f7b68dbef65cd30",
+    "inputs_config.json": "0e784722f400ac08f97cbd8dc9a952cb77239f73ca7b9d185d10ba353c1d533f",
+    "scripts/clock_rephasing.py": "348b49cdf9a6167e3c4aeff0a6f636de572259b365eab49888be5a838e4c3323",
+    "scripts/package_sendback.py": "9d2f3ca6e912a626c719f0829475a2c25ff39e335ba679317dfc15d6aca98bb2",
+    "scripts/parent_f.py": "f6b1072cead1af9345ca2a190bee7cdc2a9459a817b9b0d1b5a376222e542692",
+    "scripts/plot_summary.py": "0d545a990ee42a855be7e5613e49cc53555d6f11e596aebe693cd017cc830b1e",
+    "scripts/run_audit.py": "215d46fb3f53592479159d7e5dc6c0ec12f5302d1594f09d26bf9da7c9a19bda",
+    "scripts/run_on_server.sh": "b1780b7a433c8f4c14ac2da85c9c8504e308795761d970c07594d09aab850231",
+    "scripts/verify_manifest.py": "1a6ac1a6b12e0c72ad3bf28070eb86e2beb80fb69863c9146f60a5e2bf4cdabf",
+    "tests/test_packaging.py": "a68359418ffa9a9abfbb46dd97760ad5dc41985ebe4cf88fdc2f3b9c416f8c60",
+    "tests/test_synthetic.py": "f8320cf3a633201480e56ac99eaf3c888b320743ff6c2bda15ef8f7ffe3be438"
+  },
+  "schema": "SHA256-relative-files-v1"
+}

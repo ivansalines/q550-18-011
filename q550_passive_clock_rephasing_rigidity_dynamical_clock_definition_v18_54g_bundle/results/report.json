@@ -1,0 +1,88 @@
+{
+  "version": "Q550-v18.54g",
+  "decision": "PASSIVE_REPHASING_RANK_ZERO_RIGIDITY__STATE_MIXED_CLOCK_RANK_ONE_COUNTERFACTUAL__COVARIANT_ORIGINAL_CLOCK_OBSTRUCTION_PRESERVED__NO_UNIQUE_MATERIAL_CLOCK",
+  "n_cases": 6,
+  "n_physical_local_nodes": 108,
+  "n_rephasing_rows": 1620,
+  "n_case_summary_rows": 90,
+  "n_finite_rephasing_rows": 840,
+  "n_reused_jacobi_maps": 168,
+  "n_new_jacobi_ivps": 0,
+  "n_new_nonlinear_ivps": 0,
+  "n_strict_passive_tests": 324,
+  "n_state_mixed_counterfactual_tests": 1296,
+  "strict_passive_rank_zero_all": true,
+  "state_mixed_rank_one_all": true,
+  "max_original_clock_covariance_error": 4.441109114349464e-16,
+  "max_coordinate_covariance_error": 4.441969835762314e-16,
+  "max_parent_f_source_replay_error": 0.0,
+  "max_finite_parent_replay_error": 0.0,
+  "max_constraint_defect": 3.487904228680274e-16,
+  "max_trace_model_residual": 8.392315601699892e-09,
+  "minimum_DVN_singular_value": 0.11349137475623627,
+  "max_finite_coordinate_covariance_error": 5.773159728130661e-15,
+  "max_finite_right_inverse_error": 5.117095168619818e-16,
+  "physical_window_end": 25.580000000000002,
+  "original_clock_source_min": 3.3391513167200437,
+  "original_clock_source_max": 3.4131169267731134,
+  "parent": {
+    "parent_f": {
+      "SOURCE_MANIFEST.json": 16,
+      "OUTPUT_MANIFEST.json": 9
+    },
+    "parent_e": {
+      "SOURCE_MANIFEST.json": 16,
+      "OUTPUT_MANIFEST.json": 14
+    },
+    "parent_d": {
+      "SOURCE_MANIFEST.json": 15,
+      "OUTPUT_MANIFEST.json": 15
+    },
+    "parent_c": {
+      "SOURCE_MANIFEST.json": 15,
+      "OUTPUT_MANIFEST.json": 8
+    },
+    "parent_b": {
+      "SOURCE_MANIFEST.json": 16,
+      "OUTPUT_MANIFEST.json": 11
+    },
+    "parent_a": {
+      "SOURCE_MANIFEST.json": 15,
+      "OUTPUT_MANIFEST.json": 10
+    },
+    "y": {
+      "SOURCE_MANIFEST.json": 15,
+      "OUTPUT_MANIFEST.json": 8
+    },
+    "x": {
+      "SOURCE_MANIFEST.json": 14,
+      "OUTPUT_MANIFEST.json": 9
+    },
+    "w": {
+      "SOURCE_MANIFEST.json": 13,
+      "OUTPUT_MANIFEST.json": 7
+    },
+    "v": {
+      "SOURCE_MANIFEST.json": 14,
+      "OUTPUT_MANIFEST.json": 10
+    },
+    "u": {
+      "SOURCE_MANIFEST.json": 14,
+      "OUTPUT_MANIFEST.json": 8
+    },
+    "t": {
+      "SOURCE_MANIFEST.json": 13,
+      "OUTPUT_MANIFEST.json": 7
+    }
+  },
+  "limitations": [
+    "All sampled nodes and Jacobi maps are authenticated and confined to physical xi<=25.6; no new IVPs are integrated.",
+    "An affine scaling theta->a theta+c with a>0 preserves the strict passive clock as a time-unit relabeling.",
+    "A state-dependent redefinition theta->a theta+beta.q is a counterfactual new clock, not a passive coordinate relabeling.",
+    "Under a coordinate relabeling of the same clock covector, the physical obstruction is invariant (tensorially, including dR/dxi).",
+    "Rank one for mixed clocks is a kinematic consequence of admitting configuration-dependent time and controllable velocity components, not evidence of a physical release.",
+    "The magnitude of the minimal vertical correction diverges as beta tends to zero: no uniform clock-selection stability is implied.",
+    "Frozen external forcing, interpolated historical trajectories and tangent model limit physical interpretation.",
+    "No material connection uniqueness, absolute clock identification, full closure or holonomy certification is claimed."
+  ]
+}

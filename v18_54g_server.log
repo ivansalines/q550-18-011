@@ -1,0 +1,24 @@
+SOURCE_MANIFEST_PASS 15 files
+SYNTHETIC_PASSIVE_REPHASING_RANK_AND_COUNTERFACTUAL_CLOCK_TEST_PASS
+SYNTHETIC_COMPLETE_RESULT_REPORT_ZIP_PATH_TEST_PASS
+AUTHENTIC_V1853Z_PARENT_PASS {'SOURCE_MANIFEST.json': 19, 'OUTPUT_MANIFEST.json': 9}
+AUTHENTIC_PARENT_A_Z_Y_X_W_V_U_T_PASS {'SOURCE_MANIFEST.json': 15, 'OUTPUT_MANIFEST.json': 10}
+AUTHENTIC_PARENT_B_A_Z_Y_X_W_V_U_T_PASS {'SOURCE_MANIFEST.json': 16, 'OUTPUT_MANIFEST.json': 11}
+AUTHENTIC_V1854C_B_A_Z_Y_X_W_V_U_T_PARENT_PASS {'SOURCE_MANIFEST.json': 15, 'OUTPUT_MANIFEST.json': 8}
+AUTHENTIC_V1854D_REPLAY_PASS {'SOURCE_MANIFEST.json': 15, 'OUTPUT_MANIFEST.json': 15} ANCESTORS 9
+AUTHENTIC_V1854E_PARENT_PASS {'SOURCE_MANIFEST.json': 16, 'OUTPUT_MANIFEST.json': 14} FULL_GENEALOGY 10
+AUTHENTIC_V1854F_FIX1_PARENT_PASS {'SOURCE_MANIFEST.json': 16, 'OUTPUT_MANIFEST.json': 9} FULL_GENEALOGY 11
+V1854G_CASE autonomous__autonomous local 270 finite 140 source_min 3.33915
+V1854G_CASE autonomous__original local 270 finite 140 source_min 3.33915
+V1854G_CASE autonomous__shared local 270 finite 140 source_min 3.33915
+V1854G_CASE original__autonomous local 270 finite 140 source_min 3.33916
+V1854G_CASE original__original local 270 finite 140 source_min 3.33916
+V1854G_CASE original__shared local 270 finite 140 source_min 3.33916
+Traceback (most recent call last):
+  File "/root/elab1/hysteresis/q550_passive_clock_rephasing_rigidity_dynamical_clock_definition_v18_54g_bundle/scripts/run_audit.py", line 236, in <module>
+    run(smoke=args.smoke or args.smoke_all,smoke_all=args.smoke_all)
+    ~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/root/elab1/hysteresis/q550_passive_clock_rephasing_rigidity_dynamical_clock_definition_v18_54g_bundle/scripts/run_audit.py", line 222, in run
+    plot(rows,local,finite,OUT)
+    ~~~~^^^^^^^^^^^^^^^^^^^^^^^
+TypeError: plot() takes 3 positional arguments but 4 were given

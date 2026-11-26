@@ -1,0 +1,210 @@
+{
+  "version": "Q550-v18.54g",
+  "parent_f_filename": "v18_54f_fix1_authenticated_server_sendback.zip",
+  "parent_f_sha256": "a93122b6a123ad59f438398e98b148ed9bd028af54379fd34f7b68dbef65cd30",
+  "physical_xi_start": 13.05,
+  "physical_xi_end": 25.6,
+  "boundary_tol": 1e-10,
+  "absolute_control_tol": 1e-10,
+  "relative_control_tol": 1e-09,
+  "max_constraint_defect": 2e-09,
+  "max_covariance_defect": 2e-08,
+  "max_ancestor_replay_error": 2e-07,
+  "expected_cases": 6,
+  "expected_nodes": 108,
+  "expected_finite_maps": 168,
+  "expected_variants": 15,
+  "expected_rephasing_rows": 1620,
+  "expected_finite_rows": 840,
+  "expected_case_summary_rows": 90,
+  "finite_variants": [
+    "passive_identity",
+    "passive_scale_2",
+    "tilt_q1_p0p01",
+    "tilt_q5_p0p01",
+    "tilt_q5_p0p1"
+  ],
+  "variants": [
+    {
+      "name": "passive_scale_0p5",
+      "scale": 0.5,
+      "beta": [
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "clock_class": "strict_passive"
+    },
+    {
+      "name": "passive_identity",
+      "scale": 1.0,
+      "beta": [
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "clock_class": "strict_passive"
+    },
+    {
+      "name": "passive_scale_2",
+      "scale": 2.0,
+      "beta": [
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "clock_class": "strict_passive"
+    },
+    {
+      "name": "tilt_q1_m0p1",
+      "scale": 1.0,
+      "beta": [
+        -0.1,
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "clock_class": "state_mixed_counterfactual"
+    },
+    {
+      "name": "tilt_q1_m0p01",
+      "scale": 1.0,
+      "beta": [
+        -0.01,
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "clock_class": "state_mixed_counterfactual"
+    },
+    {
+      "name": "tilt_q1_m0p001",
+      "scale": 1.0,
+      "beta": [
+        -0.001,
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "clock_class": "state_mixed_counterfactual"
+    },
+    {
+      "name": "tilt_q1_p0p001",
+      "scale": 1.0,
+      "beta": [
+        0.001,
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "clock_class": "state_mixed_counterfactual"
+    },
+    {
+      "name": "tilt_q1_p0p01",
+      "scale": 1.0,
+      "beta": [
+        0.01,
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "clock_class": "state_mixed_counterfactual"
+    },
+    {
+      "name": "tilt_q1_p0p1",
+      "scale": 1.0,
+      "beta": [
+        0.1,
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "clock_class": "state_mixed_counterfactual"
+    },
+    {
+      "name": "tilt_q5_m0p1",
+      "scale": 1.0,
+      "beta": [
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        -0.1
+      ],
+      "clock_class": "state_mixed_counterfactual"
+    },
+    {
+      "name": "tilt_q5_m0p01",
+      "scale": 1.0,
+      "beta": [
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        -0.01
+      ],
+      "clock_class": "state_mixed_counterfactual"
+    },
+    {
+      "name": "tilt_q5_m0p001",
+      "scale": 1.0,
+      "beta": [
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        -0.001
+      ],
+      "clock_class": "state_mixed_counterfactual"
+    },
+    {
+      "name": "tilt_q5_p0p001",
+      "scale": 1.0,
+      "beta": [
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.001
+      ],
+      "clock_class": "state_mixed_counterfactual"
+    },
+    {
+      "name": "tilt_q5_p0p01",
+      "scale": 1.0,
+      "beta": [
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.01
+      ],
+      "clock_class": "state_mixed_counterfactual"
+    },
+    {
+      "name": "tilt_q5_p0p1",
+      "scale": 1.0,
+      "beta": [
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.1
+      ],
+      "clock_class": "state_mixed_counterfactual"
+    }
+  ],
+  "scope": "Numerical tangent-model audit for physical xi<=25.6; reconstructs full authenticated ancestry; zero new physical and linear IVPs; state-mixed clocks are counterfactual definitions, NOT passive automorphisms."
+}
