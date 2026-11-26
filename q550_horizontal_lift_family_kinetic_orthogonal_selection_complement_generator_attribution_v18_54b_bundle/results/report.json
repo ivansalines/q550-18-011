@@ -1,0 +1,57 @@
+{
+  "version": "Q550-v18.54b",
+  "scientific_decision": "KINETIC_PULLBACK_DEGENERATE__CONDITIONAL_SASAKI_HORIZONTAL_SELECTION__ZERO_LAG_LIFT_FAMILY_ATTRIBUTED__NO_UNIQUE_MATERIAL_CONNECTION",
+  "n_authenticated_11d_traces": 6,
+  "n_new_physical_ivps": 0,
+  "n_analytic_lift_points": 3294,
+  "n_finite_horizon_rows": 120,
+  "n_kinetic_metric_points": 366,
+  "n_connection_sensitivity_rows": 732,
+  "max_sasaki_cartesian_selection_error": 1.805019580758028e-15,
+  "max_b0_linear_alpha_error": 2.3691621178124704e-16,
+  "max_parent_54a_b0_mismatch": 9.00209626674754e-16,
+  "max_gauge_bivector_error": 1.3317229806474183e-16,
+  "max_noncanonical_connection_b0_fro": 0.11860776029466888,
+  "min_kinetic_pullback_rank": 5,
+  "max_kinetic_pullback_rank": 5,
+  "min_augmented_metric_eigen": 0.009168985865508824,
+  "max_augmented_metric_cond": 525.830710766786,
+  "parent_ancestry": {
+    "parent_a": {
+      "SOURCE_MANIFEST.json": 15,
+      "OUTPUT_MANIFEST.json": 10
+    },
+    "y": {
+      "SOURCE_MANIFEST.json": 15,
+      "OUTPUT_MANIFEST.json": 8
+    },
+    "x": {
+      "SOURCE_MANIFEST.json": 14,
+      "OUTPUT_MANIFEST.json": 9
+    },
+    "w": {
+      "SOURCE_MANIFEST.json": 13,
+      "OUTPUT_MANIFEST.json": 7
+    },
+    "v": {
+      "SOURCE_MANIFEST.json": 14,
+      "OUTPUT_MANIFEST.json": 10
+    },
+    "u": {
+      "SOURCE_MANIFEST.json": 14,
+      "OUTPUT_MANIFEST.json": 8
+    },
+    "t": {
+      "SOURCE_MANIFEST.json": 13,
+      "OUTPUT_MANIFEST.json": 7
+    }
+  },
+  "limitations": [
+    "The physical kinetic energy defines a metric on configuration velocities; DV^T DV is only a degenerate 11D pullback.",
+    "A Sasaki-type product metric on (q,V,Theta) selects fixed Cartesian V for a horizontal lift; this is a declared phase-space extension, not a dynamical uniqueness theorem.",
+    "The passive Theta fiber requires an independent convention even though it does not enter the instantaneous complementary generator.",
+    "Alternative connection-tilted positive metrics select different lifts, so apparent uniqueness relies on additional connection assumptions.",
+    "Finite-horizon polarization uses the historical midpoint frozen-Jacobian approximation, not an exact variational flow.",
+    "The observed traces continue formally beyond xi=25.6; no 11D material closure or unique holonomy is proven."
+  ]
+}

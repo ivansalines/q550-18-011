@@ -1,0 +1,15 @@
+SOURCE_MANIFEST_PASS 16 files
+SYNTHETIC_KINETIC_HORIZONTAL_AND_GAUGE_PASS
+SENDBACK_ZIP_PATH_REGRESSION_PASS
+PARENT_V1854A_AUTHENTICATED {'SOURCE_MANIFEST.json': 15, 'OUTPUT_MANIFEST.json': 10}
+AUTHENTIC_V1853Z_PARENT_PASS {'SOURCE_MANIFEST.json': 19, 'OUTPUT_MANIFEST.json': 9}
+AUTHENTIC_PARENT_A_Z_Y_X_W_V_U_T_PASS {'SOURCE_MANIFEST.json': 15, 'OUTPUT_MANIFEST.json': 10}
+V1854B_CASE autonomous__autonomous nodes 61 mean_B0_gen 0.345779849 max_sasaki_error 1.18e-15
+V1854B_CASE autonomous__original nodes 61 mean_B0_gen 0.345765747 max_sasaki_error 9.93e-16
+V1854B_CASE autonomous__shared nodes 61 mean_B0_gen 0.345773627 max_sasaki_error 1e-15
+V1854B_CASE original__autonomous nodes 61 mean_B0_gen 0.345686241 max_sasaki_error 1.81e-15
+V1854B_CASE original__original nodes 61 mean_B0_gen 0.345674182 max_sasaki_error 1.26e-15
+V1854B_CASE original__shared nodes 61 mean_B0_gen 0.34568104 max_sasaki_error 8.88e-16
+V1854B_FIGURES_PASS
+V1854B KINETIC_PULLBACK_DEGENERATE__CONDITIONAL_SASAKI_HORIZONTAL_SELECTION__ZERO_LAG_LIFT_FAMILY_ATTRIBUTED__NO_UNIQUE_MATERIAL_CONNECTION ANALYTIC_ROWS 3294 FINITE_ROWS 120
+V1854B_SENDBACK_PACKAGED q550_horizontal_lift_family_kinetic_orthogonal_selection_complement_generator_attribution_v18_54b_bundle_server_sendback.zip OUTPUTS 11

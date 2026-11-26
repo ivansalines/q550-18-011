@@ -1,0 +1,20 @@
+{
+  "files": {
+    "ENVIRONMENT.md": "fcf7cce20b4f9720b2b9b80a93a32771d4cf50c05bbf81b0f00270f924e5a239",
+    "LOCAL_PREFLIGHT_VALIDATION.md": "f1f728da16e1e0229eac704660855a081965d14e193ba29d8f4dfbe6c68c3e0a",
+    "MATHEMATICAL_PROTOCOL.md": "cb63e83b753e5957be33eb4f93200dfbb1ecd874a9e343013c18fdfb830db43f",
+    "README.md": "66ee31f3ea2581385710019c1fbbc15a8c4f91a81adf0353ece304315716bdb8",
+    "SCIENTIFIC_DECISION_RULES.md": "b533a22b76661bceee3042a99e170073951ee3df69c90699d5011f2f81963d95",
+    "inputs/v18_54a_authenticated_server_sendback.zip": "bf379106e33019da130395179d29e414af06b446d9a26a4af6cdd1a08dfac204",
+    "inputs_config.json": "d5b2987596d60dc2b47b916a2ce191009ec6c4ccf1740e383e69d0f946638173",
+    "scripts/lift_geometry.py": "3bf370e00a47c44a84f2749ec0c41335f4e87b2a95a9990aff99855156f35fe2",
+    "scripts/package_sendback.py": "8dede3b230ea70712d695b9f5c4d30a3a3359789b43f3ff9e2278129d87ad94c",
+    "scripts/plot_summary.py": "25f5df44c93455929e7ebb8f4b60c29b33a97251d008c353de66fa53169c6ec0",
+    "scripts/run_audit.py": "9439c021570f6594572bb08de01384b13c9aa53cce496ac9559f320b0bd25ed2",
+    "scripts/run_on_server.sh": "5b9c9bd463a1bad4f03b4aabaea2f8bab002e5b84c09853f016cca14957cbf73",
+    "scripts/verify_ancestry.py": "f99fc2299567fc3632368b3d330ba3e6b66108fee60b90c19781a346d185c389",
+    "scripts/verify_manifest.py": "833ded26785ec506fd4d992f68e1fc135ddc46dd4664876207c60d44b96181c9",
+    "tests/test_packaging.py": "2d4f620ec0e1fd53ef73650bd016545ecfb610838bb0c8ec53341b3a272d7e0a",
+    "tests/test_synthetic.py": "1bc1b2ac981b130e4038147b1a0265d77bcb0f1fff2728270cbeae471c20b045"
+  }
+}

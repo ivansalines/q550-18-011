@@ -1,0 +1,15 @@
+{
+  "files": {
+    "results/SCIENTIFIC_REPORT_SERVER.md": "44ddd9cbb2cfcf6ccd2cfa0ecf28b2ad067878b2ec7ae5a2f2848cbb9fbbd735",
+    "results/analytic_lift_family_b0_matrices.npz": "dd9f80ee2df1ac94351f6c265d98ee7471ab66709405c3c140f664df0178af7c",
+    "results/connection_extension_sensitivity.csv": "609c9632048b65e5863be512a9e2d708dd9ef53c9bed30852683d15c48f04ef7",
+    "results/finite_lag_alpha_scaling.csv": "e2a5cf2abd28d17f834c7f5357603b544da0ee8aeb13a609446a814aebea6555",
+    "results/gauge_pullback_checks.csv": "cbf0a3c171dd67d97f2c9934addbb529f0146b41da15a8409c4bfc75e06bcb32",
+    "results/horizontal_lift_family_points.csv": "1df9ddb414b232da81d74581bb5d536285b4d4bbdfa3873feeb7df1bc2d6fc7d",
+    "results/horizontal_lift_family_summary.csv": "bb989a8a339ff90b7346fb759c4f17396f8bb5a5c72ad3b68ad938b93608ea37",
+    "results/kinetic_state_metric_selection.csv": "cf615de1e051745daf98c6b0b53fc2a81b40d5ea4d15c8812bf90651817baa1d",
+    "results/lift_selection_autonomous__original.png": "de9631d7c87c1b50a11b4930d6ab931ae23b375598391fbd4adebbdcdf783492",
+    "results/lift_selection_original__shared.png": "72ff262b5de831ae05c7f09bcc215579776ae3745fb2012a2a4bc8e571cad2ac",
+    "results/report.json": "8075a484aa0c9d8f900919d614dd83b1b11a49c94e832104d6e68530a680f559"
+  }
+}
