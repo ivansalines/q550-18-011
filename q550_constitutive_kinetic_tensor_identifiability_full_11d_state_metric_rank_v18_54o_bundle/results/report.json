@@ -1,0 +1,33 @@
+{
+  "version": "v18.54o",
+  "classification": "KINETIC_CONSTITUTIVE_11D_NOT_IDENTIFIED",
+  "objective": "Distinguish dynamically grounded observable Jacobians from a constitutive mechanical kinetic metric",
+  "kinetic_velocity_rank_values": [
+    5
+  ],
+  "observation_state_rank_values": [
+    11
+  ],
+  "state_observation_gram_spd_on_tested_nodes": true,
+  "algebraic_gram_identity_pass": true,
+  "physical_cases": 6,
+  "samples": 120,
+  "no_new_ivps": true,
+  "no_new_clock_fit": true,
+  "velocity_kinetic_candidate": "dV/dz.T @ dV/dz (rank at most 5, not SPD in 11D)",
+  "state_observation_candidate": "J_q.T J_q + beta^2 J_V.T J_V + E.T E",
+  "state_observation_caveat": "If SPD, it is a scale-dependent state-observation Gram, not the constitutive Hessian d2T/dqdot2",
+  "structural_obstruction": "An 11D first-order vector field and the output map do not uniquely identify an 11-coordinate second-order kinetic Lagrangian; xi clock is not an independent mechanical configuration coordinate",
+  "requirements_for_constitutive_certificate": [
+    "Provide explicit T(q,qdot,parameters) or L(q,qdot) for complete mechanical independent configuration degrees of freedom",
+    "Identify constraints and phase or clock gauge before evaluating Hessian",
+    "Verify Legendre rank and signature on physical constraint manifold",
+    "Derive/validate equations from Euler-Lagrange or constrained Lagrange-dAlembert and check against authenticated RHS",
+    "Only then compute connection and transport, without arbitrary nullspace completion"
+  ],
+  "not_certified": [
+    "No nondegenerate mechanical 11D kinetic mass",
+    "No unique physical Levi-Civita connection",
+    "No material memory or autoresonance or remote cancellation mechanism"
+  ]
+}
