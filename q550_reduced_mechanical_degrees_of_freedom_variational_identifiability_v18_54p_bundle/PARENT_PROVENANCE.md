@@ -1,0 +1,1 @@
+Authenticated Q550 v18.54i fix1 lineage carried unchanged from v18.54o. Model RHS and Jacobians are imported from parent scripts. The v18.54o sendback is background evidence, not silently substituted for authenticated source.

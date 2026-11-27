@@ -1,0 +1,33 @@
+{
+  "version": "v18.54p",
+  "classification": "REDUCED_MECHANICAL_VARIATIONAL_IDENTIFIABILITY_DIAGNOSTIC_ONLY",
+  "physical_cases": 6,
+  "marker_count": 24,
+  "directional_rows": 72,
+  "rank_qV_values": [
+    10
+  ],
+  "rank_qV_clock_values": [
+    11
+  ],
+  "max_relative_frozen_phase_vertical_acceleration_derivative": 0.0,
+  "reduced_second_order_candidate_dimension_if_rank10": 5,
+  "interpretation": "A rank-10 (q,V) map permits a local five-configuration-variable phase-space chart. This does not prove that dynamics descends to that chart, that a nondegenerate Lagrangian exists, or that the clock is mechanical.",
+  "frozen_phase_limit": "Off-orbit derivatives freeze external forcing phase and omega. Nonautonomous xi phase derivatives are excluded; any vanishing vertical defect is necessary but not sufficient for full time-dependent descent.",
+  "variational_inverse_problem": "A reduced Euler-Lagrange multiplier must satisfy Helmholtz conditions and reproduce the authenticated dynamics including forcing, dissipation, constraints and explicit clock dependence; not reconstructed here.",
+  "not_certified": [
+    "No nondegenerate reduced kinetic Hessian",
+    "No 11D kinetic mass tensor",
+    "No Euler-Lagrange or Lagrange-dAlembert reconstruction",
+    "No physical memory or resonance mechanism",
+    "No gauge-invariant reduction from a pointwise rank test"
+  ],
+  "new_fits": false,
+  "new_ivps": false,
+  "model_source": "authenticated Q550 RHS, config and physical-velocity Jacobians",
+  "finite_difference_steps": [
+    0.0003,
+    0.0001,
+    3e-05
+  ]
+}
