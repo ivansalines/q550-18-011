@@ -1,0 +1,28 @@
+{
+  "version": "v18.54q",
+  "classification": "EVOLVING_CLOCK_PROJECTABILITY_SYNCHRONIZATION_DIAGNOSTIC_ONLY",
+  "cases": 6,
+  "states": 24,
+  "off_orbit_rows": 72,
+  "phase_controls": 24,
+  "rank_qV_values": [
+    10
+  ],
+  "max_frozen_phase_vertical_norm": 0.0,
+  "max_clock_coupled_vertical_norm": 0.12287450967973394,
+  "max_clock_chain_relative_defect": 1.3080364285179198e-09,
+  "max_on_orbit_phase_chain_decomposition_defect": 1.5128877613526756e-08,
+  "phase_coupling_explanation": "Clock-coupled vertical perturbations change phase by phase(xi + h*delta_clock), which is a chosen off-orbit convention. A nonzero derivative is not automatically a failure of nonautonomous projectability at fixed external xi.",
+  "criterion": "For F(q,V,xi), projectability is tested at fixed xi. A clock-dependent phase extension is a separate synchronization convention. Along-trajectory decomposition checks explicit phase dependence without identifying an autonomous 10D closure.",
+  "not_certified": [
+    "Autonomous 10D reduction with no external phase",
+    "Global submersion or projectability",
+    "Unique off-orbit phase prescription",
+    "Regular kinetic Lagrangian",
+    "Helmholtz multipliers",
+    "Physical memory or resonance"
+  ],
+  "no_new_fits": true,
+  "no_new_ivps": true,
+  "parent": "authenticated v18.54i fix1 and historical ancestry; v18.54p scientific method reproduced"
+}

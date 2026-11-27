@@ -1,0 +1,10 @@
+{
+  "version": "v18.54q",
+  "files": {
+    "results/SCIENTIFIC_REPORT_SERVER.md": "715fc76dbfbe452b054ffc1f914d8017141f741882a309756fd189cdb3b74380",
+    "results/evolving_clock_on_orbit_decomposition.csv": "763cbc01511e9cdb6cadc6ebe820061dcb8ad4a5f93ca9e27965db77e21f8156",
+    "results/evolving_clock_phase_controls.csv": "f7fca866b36324aa35c7c0bd8395603295a6a850bb72e09840ad908419b9deca",
+    "results/evolving_clock_vertical_projectability.csv": "d1fd32ce8a13f2e8fccfd5e7b18b2344147757835251d0fe4254d2922596c87f",
+    "results/report.json": "bb27e4e423096058ba476596248ed9d259ba1781dd92f25f7056584f859e1068"
+  }
+}
