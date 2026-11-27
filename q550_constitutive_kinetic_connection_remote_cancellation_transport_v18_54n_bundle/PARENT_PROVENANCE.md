@@ -1,0 +1,2 @@
+# Parent provenance
+The bundle includes the authenticated v18.54i fix1 sendback and frozen v18.54j fitting samples inherited unchanged through v18.54m, along with the parent v18.54m audit source (scripts/parent_m.py). The prior v18.54m server sendback is provided separately in the conversation. Physical data is reconstructed from authenticated ancestry; v18.54m results were already checked in the previous turn. No claim of byte-identical reproduction of a new integration.
