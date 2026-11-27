@@ -1,0 +1,25 @@
+{
+  "version": "v18.54r",
+  "classification": "PHASE_DRIVEN_REDUCED_FORWARD_RECONSTRUCTION_DIAGNOSTIC_ONLY",
+  "cases": [
+    "original__shared",
+    "autonomous__autonomous"
+  ],
+  "attempts": 12,
+  "successful_attempts": 12,
+  "samples": 222,
+  "worst_q_error": 3.1725965614629843e-10,
+  "worst_V_error": 7.582941824548575e-09,
+  "no_fits": true,
+  "independent_forward_ivps": true,
+  "correction_from_authenticated_trajectory_during_ivp": false,
+  "warning": "10D RHS still evaluates original 11D RHS through a local inverse; not a separately derived autonomous 10D constitutive model. The external phase is prescribed from authenticated reconstruction. 11D forward integration is itself a numerical benchmark, not an exact solution.",
+  "chart_warning": "The state-to-velocity reconstruction is a local numerical path integral of J_V; validity must be checked via convergence and reconstructed canonical velocity. The chart can fail outside a local neighborhood.",
+  "not_certified": [
+    "Autonomous phase-free 10D dynamics",
+    "Independent 10D constitutive force",
+    "Global chart or long-time shadowing",
+    "Lagrangian or Helmholtz multiplier",
+    "Material memory or resonance"
+  ]
+}
