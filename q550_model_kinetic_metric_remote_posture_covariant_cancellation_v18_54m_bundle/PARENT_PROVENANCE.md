@@ -1,0 +1,1 @@
+Source inherited from Q550 v18.54l physical parent and frozen clock; the 95MB v18.54i authenticated sendback is included unchanged. v18.54l sendback is the scientific observational predecessor; original v18.54l script and 5D-coordinate findings are the comparison basis.

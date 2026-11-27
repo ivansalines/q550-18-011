@@ -1,0 +1,100 @@
+{
+  "version": "v18.54m",
+  "decision": "KINETIC_PULLBACK_POSTURE_DIAGNOSTIC_ONLY",
+  "physical_cases": 6,
+  "no_new_ivps": true,
+  "no_new_fits": true,
+  "metric_definition": "G_z=J_q(z)^T J_q(z), kinetic Cartesian embedding of (r1 cos phi1,r1 sin phi1,r2 cos phi2,r2 sin phi2,sqrt(m_x)*sigmoid(x)); rank deficient on 11D",
+  "metric_caveat": "This is a model-coordinate kinetic-embedding candidate, not an independently certified full mechanical kinetic tensor. No 11D SPD metric or Levi-Civita connection is asserted.",
+  "transport_caveat": "Five-dimensional source vectors are compared in fixed Cartesian configuration coordinates. Covariant source transport across different configurations is not certified without a model-derived connection.",
+  "phase_space_caveat": "Adding configuration and velocity distances needs a time scale. All combined distances are a sensitivity scan, not invariant distances.",
+  "anchor_xi": 14.471,
+  "markers": [
+    {
+      "marker": "anchor",
+      "xi": 14.471,
+      "ratio": 0.04351546876475018,
+      "q_kinetic_distance": 0.0,
+      "velocity_kinetic_distance": 0.0,
+      "velocity_cos": 1.0,
+      "source_correction_cos": -0.9999995102665645,
+      "hessian_norm": 3.483143625966634,
+      "gradient_norm": 0.0012833459273551284,
+      "baseline_norm": 3.3391610334754733,
+      "corrected_norm": 0.1453051576526729,
+      "anchor_velocity_swapped_ratio": 0.04351546876475018
+    },
+    {
+      "marker": "remote_min_ratio",
+      "xi": 21.991,
+      "ratio": 0.01090689566303075,
+      "q_kinetic_distance": 0.2286509171963745,
+      "velocity_kinetic_distance": 0.19681601122792688,
+      "velocity_cos": 0.990261717320435,
+      "source_correction_cos": -0.9999470860044477,
+      "hessian_norm": 3.377072960942215,
+      "gradient_norm": 0.01795629506307169,
+      "baseline_norm": 3.3829466645171795,
+      "corrected_norm": 0.036897446303486764,
+      "anchor_velocity_swapped_ratio": 0.018011747876550396
+    },
+    {
+      "marker": "remote_nearest_q_kinetic",
+      "xi": 22.15,
+      "ratio": 0.03192134224791086,
+      "q_kinetic_distance": 0.03389676101571795,
+      "velocity_kinetic_distance": 0.036369696662082396,
+      "velocity_cos": 0.9997395594218905,
+      "source_correction_cos": -0.9998351847686597,
+      "hessian_norm": 3.2750388187182957,
+      "gradient_norm": 0.02679521987672031,
+      "baseline_norm": 3.3914334582702463,
+      "corrected_norm": 0.10825910813246044,
+      "anchor_velocity_swapped_ratio": 0.041826049593818436
+    }
+  ],
+  "phase_space_sensitivity": [
+    {
+      "velocity_scale": 0.25,
+      "nearest_xi": 22.1515,
+      "nearest_ratio": 0.03208460103048151,
+      "position_distance": 0.03390936607493314,
+      "velocity_distance": 0.03578015576048535
+    },
+    {
+      "velocity_scale": 0.5,
+      "nearest_xi": 22.1515,
+      "nearest_ratio": 0.03208460103048151,
+      "position_distance": 0.03390936607493314,
+      "velocity_distance": 0.03578015576048535
+    },
+    {
+      "velocity_scale": 1.0,
+      "nearest_xi": 22.1545,
+      "nearest_ratio": 0.03353288807399475,
+      "position_distance": 0.03433266495344696,
+      "velocity_distance": 0.034823464365487625
+    },
+    {
+      "velocity_scale": 2.0,
+      "nearest_xi": 22.159,
+      "nearest_ratio": 0.03849758005388896,
+      "position_distance": 0.03591671658365833,
+      "velocity_distance": 0.033987941514302476
+    },
+    {
+      "velocity_scale": 4.0,
+      "nearest_xi": 22.1605,
+      "nearest_ratio": 0.04086993287458438,
+      "position_distance": 0.03667729889259609,
+      "velocity_distance": 0.033877809610609266
+    }
+  ],
+  "min_remote_clock_rate": 1.6788395588660712,
+  "pullback_ranks": [
+    5
+  ],
+  "max_lift_pullback_defect": 7.502172069945276e-16,
+  "remote_min_source_correction_cos": -0.9999470860044477,
+  "remote_min_hessian_fraction": 0.994711284183528
+}
