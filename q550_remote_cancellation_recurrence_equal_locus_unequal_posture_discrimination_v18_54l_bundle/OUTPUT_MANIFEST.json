@@ -1,0 +1,12 @@
+{
+  "version": "v18.54l",
+  "files": {
+    "results/SCIENTIFIC_REPORT_SERVER.md": "e4d60efcba7593cb769a9b13722fc38d8a476ced1439e70eb09bce158514096d",
+    "results/cross_case_remote.csv": "79990800876e497ee0b7ab822e321eb5c20fb0caf9b9f6c370509dee5a5ba199",
+    "results/diagnostic_pairs.csv": "0b81707934bd6570cbce2412293c3d5bdaf27f840fd70069c24b857b80e985db",
+    "results/refined_remote_profile.csv": "b86a67976582faea7522f35d8d77cfc401db08d1a1733d53cd123cba1f19b770",
+    "results/remote_cancellation_refinement.png": "73b990d98953610e76d5c58e5a7948167c256053a04cc377d6809515834c40a9",
+    "results/remote_locus_posture_separation.png": "549f510ea353fbcb7fcd90e77e5e201dae03d3acb4fde1d7947e1e961c7595ad",
+    "results/report.json": "a6b9fff9ab195bc33cd114599f306d14fd24f84a90c2c98fd776c8fa533b621d"
+  }
+}

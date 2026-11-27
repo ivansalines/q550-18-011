@@ -1,0 +1,25 @@
+{
+  "version": "v18.54l",
+  "files": {
+    "parent_provenance.json": "95478b5e02366927c6b2a240bc2c70a767153996cdc286dacf9347928f60da33",
+    "README.md": "f3c04cd152cda5fcbb9a22bd0be699be2b7aaae9739ba84816dab0145fdc79a7",
+    "inputs_config.json": "c2a0ef28a75725b035a2674e276e851c69210d0b15bd7c21a1f896c354fad9ce",
+    "SCIENTIFIC_DECISION_RULES.md": "f18cf1456a5c8e6d8db35a0660e821c587d2fab0f990f6c8aa52c0a3b1399b30",
+    "scripts/geometry_i_verified.py": "bfcdec86e4159e20475539ef67404d5bde650cec73c5877fd3b5130a977dab89",
+    "scripts/clock_curvature_i.py": "e7dc5de186e91d8019b1d8eea7e82a1cb40dc9ffd8ec281a4f5378d5740b2f08",
+    "scripts/package_sendback.py": "cf4461dea3b4d32614d5905861befb002b0e6c72aab1f9f220d452afa01bd7f6",
+    "scripts/parent_i.py": "7f83ddc4cd02d99b93b72b448c4fcc15d43da9d65c64c69e1d4829d43652e4ae",
+    "scripts/clock_j.py": "7eeaa6e21e84ff30f0d1edc6f2f6602cccbf87677c927a47751c19c02cad7f94",
+    "scripts/run_on_server.sh": "c1e5b1afaf06c54d8f70b5ab583f14ff55ec117e431d7843bc9da19939573d21",
+    "scripts/verify_manifest.py": "c609a44290afffa937dfc102e6b973aef81b94b78e87f047c4c1988f5b3fe10a",
+    "scripts/trajectory_j.py": "86f7487b595f32a18b594fa649d8d88a57933894f8815cb7b519aab6450a3bb8",
+    "scripts/run_audit.py": "9f69ee59e47eba38a92d45ba6e5509d6aa59b044297a1ed9ece4feedeb06d29b",
+    "inputs/physical_anchor_stitched_clock_fit_and_holdout.csv": "63325861222993cb383cd74038fbd0a0d710d28f815f635a93c0fe4df62ead0d",
+    "inputs/parent_k_cancellation_connected_components.csv": "c2ac7117c2eb0583467db4e1a18a78bdfc20e0861b72f1dcf6f4fc736e6696ce",
+    "inputs/physical_anchor_stitched_clock_samples.csv": "971e7ee9d9b386a536afd67075dc8d4ffe77d4e1c704cc57af5f6e77a57f4cfc",
+    "inputs/v18_54i_fix1_authenticated_server_sendback.zip": "5f71aa13d6a723c3fa71f0cf97140ab760a7663b49bcd8beb10e7ab1a53ab3be",
+    "inputs/parent_k_report.json": "8d5ae42d6704774437e6c6d2ac40b2f77624d1bba0d079cd65a616e99adad4b6",
+    "inputs/parent_k_frozen_clock_out_of_window_samples.csv": "b7803b148d3f110376c34862ef159155e6d270906775fa7567db8e785a135aa8",
+    "tests/test_synthetic.py": "84ebb4ea415bfe228471c28cb8adeafab3258457e285c95fc4a82e6957f7502a"
+  }
+}
